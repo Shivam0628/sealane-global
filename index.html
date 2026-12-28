@@ -3,65 +3,157 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sealane Global | Get paid for your exports in days, not months</title>
-<meta name="description" content="Sealane Global helps Indian exporters turn unpaid export invoices into working capital through regulated lenders, without pledging property.">
+<title>Sealane Global | Ship today. Get paid in days.</title>
+<meta name="description" content="Sealane Global introduces Indian exporters to regulated lenders who pay most of an export invoice soon after shipment, without property as security.">
 <!-- Temporary preview site: keep out of search engines until the name and domain are confirmed. -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b2545'/%3E%3Cpath d='M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0' fill='none' stroke='%23e0a82e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071c22'/%3E%3Cpath d='M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0' fill='none' stroke='%23f0b23e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.className = "js";</script>
 <style>
   :root {
-    --navy: #0b2545;
-    --navy-2: #13315c;
-    --ink: #1b2430;
-    --muted: #5b6676;
-    --line: #dfe5ec;
+    --deep: #04151a;
+    --navy: #082229;
+    --navy-2: #11444f;
+    --teal: #37c2b4;
+    --ink: #12222a;
+    --muted: #5a6a72;
+    --line: #dde5e8;
     --paper: #ffffff;
-    --wash: #f4f7fa;
-    --gold: #e0a82e;
-    --good: #1f7a4d;
-    --good-bg: #e6f4ec;
-    --warn: #8a5a00;
-    --warn-bg: #fdf3da;
-    --bad: #a3322a;
-    --bad-bg: #fbe9e7;
-    --max: 1100px;
+    --wash: #f3f7f8;
+    --gold: #f0b23e;
+    --good: #1f7a4d; --good-bg: #e6f4ec;
+    --warn: #8a5a00; --warn-bg: #fdf3da;
+    --bad: #a3322a;  --bad-bg: #fbe9e7;
+    --max: 1140px;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    color: var(--ink);
-    background: var(--paper);
-    line-height: 1.6;
-    font-size: 17px;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink); background: var(--paper); line-height: 1.6; font-size: 17px;
+    -webkit-font-smoothing: antialiased;
   }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
   a { color: var(--navy-2); }
   button, input, select { font: inherit; }
   :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
-  header.bar { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 20; }
-  header.bar .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 14px; padding-bottom: 14px; gap: 16px; }
-  .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.02em; font-size: 20px; }
-  .brand svg { width: 34px; height: 34px; flex: none; }
-  .brand b { color: var(--gold); font-weight: 700; }
-  nav a { color: #d7e0ec; text-decoration: none; margin-left: 20px; font-size: 15px; }
+  /* ---------- Nav ---------- */
+  header.bar { position: fixed; inset: 0 0 auto 0; z-index: 30; color: #fff; transition: background 0.3s ease, box-shadow 0.3s ease; }
+  header.bar.solid { background: rgba(4, 21, 26, 0.92); backdrop-filter: blur(8px); box-shadow: 0 1px 0 rgba(255,255,255,0.08); }
+  header.bar .wrap { display: flex; align-items: center; gap: 36px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 600; font-size: 19px; letter-spacing: 0.01em; }
+  .brand svg { width: 28px; height: 28px; flex: none; }
+  nav { display: flex; gap: 26px; flex: 1; }
+  nav a { color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px; }
   nav a:hover { color: #fff; }
+  .pill { background: #fff; color: var(--deep); text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 18px; border-radius: 8px; border: 0; cursor: pointer; display: inline-block; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .pill:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
+  .pill.dark { background: var(--navy); color: #fff; }
 
-  .hero { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 56px 0 64px; }
-  .hero .wrap { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
-  .hero h1 { font-size: clamp(32px, 4.4vw, 50px); line-height: 1.12; margin: 0 0 18px; letter-spacing: -0.01em; }
-  .hero p.lead { font-size: clamp(17px, 1.8vw, 20px); color: #d7e0ec; margin: 0 0 26px; max-width: 48ch; }
-  .btn { display: inline-block; background: var(--gold); color: #1d1400; font-weight: 700; text-decoration: none; padding: 13px 22px; border-radius: 8px; border: 0; cursor: pointer; }
-  .btn:hover { filter: brightness(1.06); }
-  .btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.45); margin-left: 10px; }
-  .points { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 8px; color: #d7e0ec; font-size: 16px; }
-  .points li::before { content: "\2713"; color: var(--gold); font-weight: 700; margin-right: 10px; }
+  /* ---------- Hero ---------- */
+  .hero { position: relative; min-height: min(100vh, 880px); min-height: max(640px, min(100vh, 880px)); background: var(--deep); color: #fff; overflow: hidden; display: flex; }
+  .ocean { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4,21,26,0.94) 0%, rgba(4,21,26,0.72) 38%, rgba(4,21,26,0.08) 70%, rgba(4,21,26,0) 100%); pointer-events: none; }
+  .hero .wrap { position: relative; z-index: 2; width: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: 150px; padding-bottom: 56px; }
+  .tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.14); color: rgba(255,255,255,0.88); font-size: 14px; padding: 7px 14px; border-radius: 999px; }
+  .tag i { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 0 rgba(55,194,180,0.7); animation: ping 2.2s infinite; }
+  @keyframes ping { 70% { box-shadow: 0 0 0 9px rgba(55,194,180,0); } 100% { box-shadow: 0 0 0 0 rgba(55,194,180,0); } }
+  .hero h1 { font-size: clamp(40px, 6.2vw, 76px); line-height: 1.06; font-weight: 300; letter-spacing: -0.025em; margin: 22px 0 30px; }
+  .hero h1 b { font-weight: 600; }
+  .cta { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .cta small { color: rgba(255,255,255,0.72); font-size: 14.5px; max-width: 26ch; line-height: 1.35; }
+  .hero p.foot { color: rgba(255,255,255,0.78); max-width: 46ch; margin: 56px 0 0; font-size: 16px; }
 
-  /* Calculator */
-  .calc { background: #fff; color: var(--ink); border-radius: 14px; padding: 24px; box-shadow: 0 18px 40px rgba(0,0,0,0.25); }
-  .calc h2 { margin: 0 0 4px; font-size: 21px; color: var(--navy); }
+  .ship { transform: translate(1140px, 420px) rotate(-38deg) scale(1.08); }
+  .sail { animation: sail 9s ease-in-out infinite alternate; }
+  @keyframes sail { from { transform: translate(0, 10px); } to { transform: translate(0, -14px); } }
+  .foam { animation: foam 3.2s ease-in-out infinite alternate; }
+  @keyframes foam { from { opacity: 0.16; } to { opacity: 0.42; } }
+  .swell { animation: swell 26s linear infinite; }
+  @keyframes swell { from { transform: translate(0, 0); } to { transform: translate(-220px, 120px); } }
+  .glint { animation: glint 7s ease-in-out infinite alternate; }
+  @keyframes glint { from { opacity: 0.25; } to { opacity: 0.6; } }
+
+  /* hero entrance */
+  .js .enter { opacity: 0; transform: translateY(22px); animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
+  .js .enter.d1 { animation-delay: 0.15s; } .js .enter.d2 { animation-delay: 0.3s; } .js .enter.d3 { animation-delay: 0.45s; } .js .enter.d4 { animation-delay: 0.7s; }
+  @keyframes enter { to { opacity: 1; transform: none; } }
+
+  /* ---------- Marquee ---------- */
+  .marquee { background: var(--deep); color: rgba(255,255,255,0.62); border-top: 1px solid rgba(255,255,255,0.08); overflow: hidden; padding: 16px 0; font-size: 14.5px; white-space: nowrap; }
+  .marquee .lab { color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; margin-right: 28px; }
+  .track { display: inline-flex; gap: 40px; animation: slide 48s linear infinite; padding-left: 40px; }
+  .track span::before { content: "\2022"; color: var(--teal); margin-right: 40px; }
+  @keyframes slide { to { transform: translateX(-50%); } }
+
+  /* ---------- Sections ---------- */
+  section { padding: 84px 0; scroll-margin-top: 64px; }
+  section.alt { background: var(--wash); }
+  section.dark { background: var(--deep); color: #fff; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 12.5px; color: var(--navy-2); font-weight: 600; margin: 0 0 10px; }
+  .dark .eyebrow { color: var(--teal); }
+  h2.t { font-size: clamp(28px, 3.6vw, 42px); line-height: 1.15; font-weight: 400; letter-spacing: -0.02em; margin: 0 0 12px; color: var(--navy); }
+  h2.t b { font-weight: 600; }
+  .dark h2.t { color: #fff; }
+  p.sub { color: var(--muted); margin: 0 0 36px; max-width: 62ch; }
+  .dark p.sub { color: rgba(255,255,255,0.7); }
+
+  .js .rv { opacity: 0; transform: translateY(26px); transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .js .rv.in { opacity: 1; transform: none; }
+  .js .rv.s1 { transition-delay: 0.1s; } .js .rv.s2 { transition-delay: 0.2s; } .js .rv.s3 { transition-delay: 0.3s; }
+
+  /* ---------- Money flow ---------- */
+  .flow { display: grid; grid-template-columns: 1.45fr 0.9fr; gap: 36px; align-items: start; }
+  .board { background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 14px; }
+  .board svg { width: 100%; height: auto; display: block; }
+  .lane { fill: none; stroke: rgba(255,255,255,0.16); stroke-width: 2; stroke-dasharray: 5 7; }
+  .lane.on { stroke: var(--gold); stroke-width: 2.5; stroke-dasharray: none; filter: drop-shadow(0 0 6px rgba(240,178,62,0.6)); }
+  .lane.goods.on, .lane.intro.on { stroke: var(--teal); filter: drop-shadow(0 0 6px rgba(55,194,180,0.6)); }
+  .node rect { fill: #0b2b33; stroke: rgba(255,255,255,0.18); stroke-width: 1.5; transition: all 0.3s ease; }
+  .node.on rect { stroke: var(--gold); fill: #123b45; filter: drop-shadow(0 0 14px rgba(240,178,62,0.35)); }
+  .node text { fill: #fff; font-size: 29px; font-weight: 600; text-anchor: middle; }
+  .node text.s { fill: rgba(255,255,255,0.6); font-size: 20px; font-weight: 400; }
+  .node .ic { fill: none; stroke: var(--teal); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .lanelabel { fill: rgba(255,255,255,0.5); font-size: 19px; text-anchor: middle; }
+  #token { opacity: 0; transition: opacity 0.25s ease; }
+  #token.show { opacity: 1; }
+  .meters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .mtr { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 12px 16px; }
+  .mtr span { display: block; font-size: 12.5px; color: rgba(255,255,255,0.55); text-transform: uppercase; letter-spacing: 0.08em; }
+  .mtr strong { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; color: #fff; }
+  .mtr strong.g { color: var(--gold); }
+  ol.fsteps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  ol.fsteps li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid transparent; cursor: pointer; color: rgba(255,255,255,0.55); transition: all 0.3s ease; }
+  ol.fsteps li:hover { background: rgba(255,255,255,0.04); }
+  ol.fsteps li .num { width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25); display: grid; place-items: center; font-size: 13px; }
+  ol.fsteps li strong { display: block; color: rgba(255,255,255,0.8); font-weight: 600; }
+  ol.fsteps li span.d { display: block; font-size: 14.5px; max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.4s ease, opacity 0.4s ease; }
+  ol.fsteps li.on { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.14); color: rgba(255,255,255,0.8); }
+  ol.fsteps li.on .num { background: var(--gold); border-color: var(--gold); color: #1d1400; font-weight: 700; }
+  ol.fsteps li.on strong { color: #fff; }
+  ol.fsteps li.on span.d { max-height: 120px; opacity: 1; margin-top: 2px; }
+  ol.fsteps li.done .num { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
+  .fctrl { display: flex; gap: 10px; margin-top: 16px; }
+  .fctrl button { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; padding: 8px 16px; cursor: pointer; }
+  .fctrl button:hover { background: rgba(255,255,255,0.08); }
+  .fnote { font-size: 13px; color: rgba(255,255,255,0.5); margin: 14px 0 0; }
+
+  /* ---------- Fact tiles ---------- */
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+  .fact { border: 1px solid var(--line); border-radius: 16px; padding: 26px; background: var(--paper); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .fact:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(8,34,41,0.1); }
+  .fact .big { font-size: 40px; font-weight: 300; letter-spacing: -0.02em; color: var(--navy); line-height: 1.1; }
+  .fact h3 { margin: 10px 0 6px; font-size: 18px; color: var(--navy); }
+  .fact p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+  /* ---------- Calculator ---------- */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .split ul.ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .split ul.ticks li::before { content: "\2713"; color: var(--good); font-weight: 700; margin-right: 10px; }
+  .calc { background: #fff; color: var(--ink); border-radius: 18px; padding: 28px; border: 1px solid var(--line); box-shadow: 0 24px 50px rgba(8,34,41,0.1); }
+  .calc h3 { margin: 0 0 4px; font-size: 21px; color: var(--navy); }
   .calc p.hint { margin: 0 0 16px; color: var(--muted); font-size: 14.5px; }
   .field { margin-bottom: 14px; }
   .field label { display: flex; justify-content: space-between; font-size: 14.5px; color: var(--muted); margin-bottom: 4px; }
@@ -80,46 +172,42 @@
   .result .big strong { color: var(--good); }
   .bar2 { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--line); margin: 4px 0 2px; }
   .bar2 i { display: block; height: 100%; transition: width 0.25s ease; }
-  .bar2 .a { background: var(--navy-2); } .bar2 .b { background: #6f93c4; } .bar2 .c { background: var(--gold); }
+  .bar2 .a { background: var(--navy-2); } .bar2 .b { background: #6fb3ad; } .bar2 .c { background: var(--gold); }
   .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
   .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
   .result .bar2 { justify-content: flex-start; gap: 0; }
   .result .legend { justify-content: flex-start; gap: 14px; font-size: 13px; }
   .small { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
 
-  section { padding: 64px 0; scroll-margin-top: 60px; }
-  section.alt { background: var(--wash); }
-  h2.t { font-size: clamp(24px, 3vw, 32px); margin: 0 0 8px; color: var(--navy); letter-spacing: -0.01em; }
-  p.sub { color: var(--muted); margin: 0 0 28px; max-width: 64ch; }
-
-  /* Eligibility checker */
+  /* ---------- Checker ---------- */
   .quiz { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: start; }
-  .q { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+  .q { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
   .q p { margin: 0 0 10px; font-weight: 600; color: var(--navy); }
   .chips { display: flex; gap: 8px; flex-wrap: wrap; }
-  .chip { border: 1px solid var(--line); background: var(--paper); color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 15px; }
+  .chip { border: 1px solid var(--line); background: var(--paper); color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 15px; transition: all 0.15s ease; }
   .chip:hover { border-color: var(--navy-2); }
   .chip[aria-pressed=true] { background: var(--navy); color: #fff; border-color: var(--navy); }
-  .verdict { position: sticky; top: 84px; border-radius: 12px; padding: 22px; border: 1px solid var(--line); background: var(--paper); }
+  .verdict { position: sticky; top: 90px; border-radius: 14px; padding: 22px; border: 1px solid var(--line); background: var(--paper); transition: background 0.3s ease, border-color 0.3s ease; }
   .verdict h3 { margin: 0 0 8px; font-size: 20px; }
   .verdict p { margin: 0 0 10px; }
-  .verdict ul { margin: 0; padding-left: 20px; }
+  .verdict ul { margin: 0 0 10px; padding-left: 20px; }
   .verdict.good { background: var(--good-bg); border-color: #b7dcc6; } .verdict.good h3 { color: var(--good); }
   .verdict.maybe { background: var(--warn-bg); border-color: #efd699; } .verdict.maybe h3 { color: var(--warn); }
   .verdict.no { background: var(--bad-bg); border-color: #efc2bd; } .verdict.no h3 { color: var(--bad); }
   .meter { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin-bottom: 14px; }
   .meter i { display: block; height: 100%; width: 0; background: var(--navy-2); transition: width 0.25s ease; }
+  .btn { display: inline-block; background: var(--navy); color: #fff; font-weight: 600; text-decoration: none; padding: 11px 20px; border-radius: 8px; border: 0; cursor: pointer; }
 
-  /* Cycle explorer */
+  /* ---------- Cycle explorer ---------- */
   .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
-  .tab { border: 1px solid var(--line); background: var(--paper); padding: 9px 16px; border-radius: 8px; cursor: pointer; color: var(--ink); }
+  .tab { border: 1px solid var(--line); background: var(--paper); padding: 9px 16px; border-radius: 8px; cursor: pointer; color: var(--ink); transition: all 0.15s ease; }
   .tab[aria-selected=true] { background: var(--navy); color: #fff; border-color: var(--navy); }
-  .stage { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .stage { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
   .stage > p.about { margin: 0 0 18px; color: var(--muted); }
   .actors { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 18px; }
-  .actor { border: 2px solid var(--line); border-radius: 10px; padding: 12px 10px; text-align: center; color: var(--muted); background: var(--wash); transition: all 0.2s ease; font-size: 15px; }
+  .actor { border: 2px solid var(--line); border-radius: 10px; padding: 12px 10px; text-align: center; color: var(--muted); background: var(--wash); transition: all 0.25s ease; font-size: 15px; }
   .actor small { display: block; font-size: 12.5px; }
-  .actor.on { border-color: var(--gold); background: #fff8e6; color: var(--navy); font-weight: 700; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(224,168,46,0.25); }
+  .actor.on { border-color: var(--gold); background: #fff8e6; color: var(--navy); font-weight: 700; transform: translateY(-3px); box-shadow: 0 8px 18px rgba(240,178,62,0.28); }
   .stepbox { border-left: 4px solid var(--gold); padding: 6px 0 6px 16px; min-height: 96px; }
   .stepbox .n { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
   .stepbox h3 { margin: 2px 0 6px; color: var(--navy); font-size: 20px; }
@@ -133,18 +221,19 @@
   .dots button.cur { background: var(--gold); border-color: var(--gold); color: #1d1400; font-weight: 700; }
   .dots button.done { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
 
-  /* Glossary */
+  /* ---------- Glossary ---------- */
   .search { width: 100%; max-width: 460px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; }
   .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
   .gl { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-  .term { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .term { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .term:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(8,34,41,0.08); }
   .term h3 { margin: 0 0 2px; font-size: 17.5px; color: var(--navy); }
-  .term .tag { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .term .tag { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: none; border: 0; padding: 0; display: block; }
   .term p { margin: 6px 0 0; font-size: 15.5px; }
   .empty { color: var(--muted); }
 
-  /* Red flags */
-  details { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 0 18px; margin-bottom: 10px; }
+  /* ---------- Safety ---------- */
+  details { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 0 18px; margin-bottom: 10px; }
   details[open] { border-color: #efc2bd; }
   summary { cursor: pointer; padding: 14px 0; font-weight: 600; color: var(--navy); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
   summary::-webkit-details-marker { display: none; }
@@ -152,103 +241,229 @@
   details[open] summary::after { content: "\2212"; }
   details p { margin: 0 0 14px; }
   .cols { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: start; }
-  .panel { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; }
+  .panel { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
   .panel h3 { margin: 0 0 10px; color: var(--navy); font-size: 19px; }
   .panel ol, .panel ul { margin: 0; padding-left: 20px; }
   .panel li { margin-bottom: 8px; }
 
-  .contact { background: var(--navy); color: #fff; }
-  .contact h2.t { color: #fff; }
-  .contact p { color: #d7e0ec; max-width: 60ch; }
-  .contact .box { margin-top: 20px; border: 1px solid rgba(255,255,255,0.25); border-radius: 12px; padding: 20px 24px; max-width: 520px; }
+  /* ---------- Contact / footer ---------- */
+  .contact { background: var(--deep); color: #fff; position: relative; overflow: hidden; }
+  .contact::before { content: ""; position: absolute; right: -180px; top: -180px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(55,194,180,0.22), rgba(55,194,180,0) 65%); }
+  .contact .wrap { position: relative; }
+  .contact p { color: rgba(255,255,255,0.75); max-width: 60ch; }
+  .contact .box { margin-top: 22px; border: 1px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 20px 24px; max-width: 520px; background: rgba(255,255,255,0.04); }
   .contact .box strong { color: var(--gold); }
-
-  footer { background: #071a31; color: #9fb0c6; font-size: 14px; padding: 28px 0; }
+  footer { background: #020d10; color: rgba(255,255,255,0.5); font-size: 14px; padding: 28px 0; }
   footer p { margin: 0 0 6px; max-width: 95ch; }
 
-  @media (max-width: 860px) {
+  @media (max-width: 900px) {
     nav { display: none; }
-    .hero .wrap, .quiz, .cols { grid-template-columns: 1fr; }
+    header.bar .wrap { justify-content: space-between; }
+    .flow, .split, .quiz, .cols { grid-template-columns: 1fr; }
     .verdict { position: static; }
-    section { padding: 48px 0; }
-    .btn.ghost { margin: 10px 0 0; }
+    section { padding: 60px 0; }
+    .hero::after { background: linear-gradient(180deg, rgba(4,21,26,0.9) 0%, rgba(4,21,26,0.72) 55%, rgba(4,21,26,0.15) 100%); }
+    .ship { transform: translate(960px, 610px) rotate(-38deg) scale(0.6); }
+    .hero .wrap { padding-top: 120px; }
+    .node text { font-size: 32px; } .node text.s { font-size: 23px; } .lanelabel { font-size: 23px; }
   }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .js .enter, .js .rv { opacity: 1; transform: none; }
+  }
 </style>
 </head>
 <body>
 
-<header class="bar">
+<header class="bar" id="bar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Sealane Global home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#13315c"/><path d="M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0" fill="none" stroke="#e0a82e" stroke-width="5" stroke-linecap="round"/></svg>
-      <span>Sealane <b>Global</b></span>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26c8-9 16-9 24 0s16 9 24 0M8 42c8-9 16-9 24 0s16 9 24 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+      <span>Sealane Global</span>
     </a>
     <nav aria-label="Sections">
+      <a href="#flow">How it works</a>
+      <a href="#calculator">Calculator</a>
       <a href="#check">Do I qualify?</a>
-      <a href="#cycles">How trade payments work</a>
+      <a href="#cycles">Trade payments</a>
       <a href="#glossary">Glossary</a>
-      <a href="#safety">Stay safe</a>
-      <a href="#contact">Contact</a>
     </nav>
+    <a class="pill" href="#contact">Talk to us</a>
   </div>
 </header>
 
 <main id="top">
 
 <div class="hero">
+  <svg class="ocean" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="sea" cx="72%" cy="42%" r="85%">
+        <stop offset="0" stop-color="#145560"/><stop offset="0.45" stop-color="#0a3038"/><stop offset="1" stop-color="#04151a"/>
+      </radialGradient>
+      <filter id="water" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.006 0.035" numOctaves="3" seed="7"/>
+        <feColorMatrix values="0 0 0 0 0.75  0 0 0 0 0.95  0 0 0 0 0.95  0 0 0 2.2 -1.25"/>
+      </filter>
+      <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+      <filter id="soft2"><feGaussianBlur stdDeviation="2.2"/></filter>
+      <linearGradient id="wake" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e9fbfb" stop-opacity="0.75"/><stop offset="0.35" stop-color="#bfeeee" stop-opacity="0.28"/><stop offset="1" stop-color="#bfeeee" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="hull" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#7d1f1a"/><stop offset="0.5" stop-color="#c2382d"/><stop offset="1" stop-color="#8f241d"/>
+      </linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sea)"/>
+    <g class="swell"><rect x="-300" y="-300" width="2300" height="1500" filter="url(#water)" opacity="0.22"/></g>
+    <g class="glint"><rect x="-300" y="-300" width="2300" height="1500" filter="url(#water)" opacity="0.18" transform="rotate(-24 800 450) scale(1.6)"/></g>
+
+    <g class="ship"><g class="sail">
+      <!-- wake -->
+      <path d="M-58 270 L-250 1250 L250 1250 L58 270 Z" fill="url(#wake)" filter="url(#soft)"/>
+      <path d="M-34 285 C-10 520 -70 760 -40 1250 L60 1250 C20 800 30 520 34 285 Z" fill="#effefe" opacity="0.32" filter="url(#soft)"/>
+      <path class="foam" d="M-62 240 L-260 1200" stroke="#eaffff" stroke-width="9" stroke-linecap="round" opacity="0.3" filter="url(#soft)"/>
+      <path class="foam" d="M62 240 L260 1200" stroke="#eaffff" stroke-width="9" stroke-linecap="round" opacity="0.3" filter="url(#soft)"/>
+      <path d="M-58 -170 C-80 -60 -120 120 -170 420" stroke="#eaffff" stroke-width="6" fill="none" opacity="0.14" filter="url(#soft)"/>
+      <path d="M58 -170 C80 -60 120 120 170 420" stroke="#eaffff" stroke-width="6" fill="none" opacity="0.14" filter="url(#soft)"/>
+      <!-- shadow + hull -->
+      <path d="M14 -280 C56 -240 80 -190 80 -140 L80 280 Q80 300 60 300 L-30 300 Q-48 300 -48 280 L-48 -140 C-48 -190 -24 -240 14 -280 Z" fill="#000" opacity="0.35" filter="url(#soft)"/>
+      <path d="M0 -292 C42 -250 64 -200 64 -150 L64 268 Q64 288 46 288 L-46 288 Q-64 288 -64 268 L-64 -150 C-64 -200 -42 -250 0 -292 Z" fill="url(#hull)"/>
+      <path d="M0 -276 C34 -240 54 -196 54 -150 L54 264 Q54 278 42 278 L-42 278 Q-54 278 -54 264 L-54 -150 C-54 -196 -34 -240 0 -276 Z" fill="#5c1814"/>
+      <g id="boxes"></g>
+      <!-- bridge -->
+      <rect x="-50" y="196" width="100" height="46" rx="3" fill="#eef3f4"/>
+      <rect x="-50" y="196" width="100" height="10" fill="#c9d3d6"/>
+      <rect x="-14" y="246" width="28" height="22" rx="2" fill="#d9532f"/>
+      <rect x="-40" y="212" width="80" height="6" fill="#16343b"/>
+    </g></g>
+  </svg>
+
   <div class="wrap">
     <div>
-      <h1>Get paid for your exports in days, not months.</h1>
-      <p class="lead">Sealane Global introduces Indian exporters to regulated lenders who pay most of an export invoice soon after shipment, without property as security.</p>
-      <a class="btn" href="#check">Check if you qualify</a>
-      <a class="btn ghost" href="#cycles">See how it works</a>
-      <ul class="points">
-        <li>The lender pays you directly. Money never passes through us.</li>
-        <li>You pay Sealane Global nothing. The lender pays our fee.</li>
-        <li>No upfront charges, at any stage.</li>
+      <span class="tag enter"><i></i>Export invoice finance for Indian exporters</span>
+      <h1 class="enter d1">Ship today.<br>Get paid in <b>days.</b></h1>
+      <div class="cta enter d2">
+        <a class="pill" href="#check">Check if you qualify</a>
+        <small>No fee to exporters. The lender pays you directly.</small>
+      </div>
+    </div>
+    <p class="foot enter d4">We introduce exporters to regulated lenders who pay most of an invoice soon after shipment, so cash is not stuck for 60 to 120 days while the buyer's payment is on its way.</p>
+  </div>
+</div>
+
+<div class="marquee" aria-label="Sectors this service is built for">
+  <div class="track" id="track"></div>
+</div>
+
+<section class="dark" id="flow">
+  <div class="wrap">
+    <p class="eyebrow rv">How the money moves</p>
+    <h2 class="t rv">From shipment to cash, <b>step by step.</b></h2>
+    <p class="sub rv">Watch one Rs 50 lakh invoice on 90-day terms. The lender funds the exporter; Sealane Global makes the introduction and never touches the money.</p>
+    <div class="flow">
+      <div class="rv s1">
+        <div class="board">
+          <svg viewBox="0 0 1000 640" role="img" aria-label="Animated diagram of money moving between exporter, lender and overseas buyer">
+            <path class="lane goods" id="L_goods" d="M290 170 Q500 20 710 170"/>
+            <path class="lane intro" id="L_intro1" d="M110 290 L190 474"/>
+            <path class="lane intro" id="L_intro2" d="M390 520 L500 520"/>
+            <path class="lane" id="L_doc" d="M290 262 Q400 330 520 470"/>
+            <path class="lane" id="L_adv" d="M520 470 Q400 330 290 262"/>
+            <path class="lane" id="L_pay" d="M860 290 Q870 470 770 530"/>
+            <path class="lane" id="L_fee" d="M500 562 L390 562"/>
+            <text class="lanelabel" x="500" y="66">goods and invoice</text>
+            <text class="lanelabel" x="836" y="404" text-anchor="end">buyer's payment</text>
+            <text class="lanelabel" x="424" y="330" transform="rotate(44 424 330)">invoice and funding</text>
+            <g class="node" id="N_exporter"><rect x="20" y="150" width="270" height="140" rx="22"/>
+              <g transform="translate(155.0 192) scale(1.5)"><path class="ic" d="M-22 -10h44v24h-44zM-14 -10v-8h28v8M-22 2h44"/></g>
+              <text x="155.0" y="248">Exporter</text><text class="s" x="155.0" y="274">India</text></g>
+            <g class="node" id="N_buyer"><rect x="710" y="150" width="270" height="140" rx="22"/>
+              <g transform="translate(845.0 192) scale(1.5)"><path class="ic" d="M-18 14v-28l18-8 18 8v28zM-6 14v-12h12v12M-9 -8h4M5 -8h4"/></g>
+              <text x="845.0" y="248">Overseas buyer</text><text class="s" x="845.0" y="274">pays in 90 days</text></g>
+            <g class="node" id="N_lender"><rect x="500" y="470" width="270" height="140" rx="22"/>
+              <g transform="translate(635.0 512) scale(1.5)"><path class="ic" d="M-22 14h44M-18 14v-16M-6 14v-16M6 14v-16M18 14v-16M-24 -2l24-12 24 12z"/></g>
+              <text x="635.0" y="568">Lender</text><text class="s" x="635.0" y="594">regulated</text></g>
+            <g class="node" id="N_sealane"><rect x="120" y="474" width="270" height="132" rx="22"/>
+              <g transform="translate(255.0 516) scale(1.5)"><path class="ic" d="M-18 -6c6-7 12-7 18 0s12 7 18 0M-18 6c6-7 12-7 18 0s12 7 18 0"/></g>
+              <text x="255.0" y="572">Sealane Global</text><text class="s" x="255.0" y="598">introducer</text></g>
+            <g id="token">
+              <circle r="25" fill="#f0b23e" id="tk_bg"/>
+              <text id="tk_tx" text-anchor="middle" y="7" font-size="20" font-weight="700" fill="#1d1400">Rs</text>
+            </g>
+          </svg>
+        </div>
+        <div class="meters">
+          <div class="mtr"><span>Exporter has received</span><strong class="g" id="mRecv">Rs 0</strong></div>
+          <div class="mtr"><span>Timeline</span><strong id="mDay">Day 0</strong></div>
+        </div>
+      </div>
+      <div class="rv s2">
+        <ol class="fsteps" id="fsteps"></ol>
+        <div class="fctrl">
+          <button type="button" id="fPlay">Pause</button>
+          <button type="button" id="fReplay">Replay</button>
+        </div>
+        <p class="fnote">Illustration with example figures: 80% advance and a fee of about 1.2% a month. The lender sets the real terms.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow rv">Why exporters use it</p>
+    <h2 class="t rv">Cash for the next order, <b>without the wait.</b></h2>
+    <p class="sub rv">Typical terms from export finance lenders. Yours are set by the lender after it checks you and your buyers.</p>
+    <div class="facts">
+      <div class="fact rv"><div class="big">80&ndash;90%</div><h3>Paid on shipment</h3><p>Most of the invoice value arrives within days of shipping. The balance follows when your buyer pays.</p></div>
+      <div class="fact rv s1"><div class="big">No property</div><h3>As security</h3><p>The lender relies on your overseas buyer and your shipment, not on your land or building.</p></div>
+      <div class="fact rv s2"><div class="big">Rs 0</div><h3>Charged by us</h3><p>The lender pays our fee when your facility is used. We never ask exporters for money.</p></div>
+      <div class="fact rv s3"><div class="big">Direct</div><h3>Lender to you</h3><p>Funds go from the lender's account to yours. Nothing passes through Sealane Global.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="calculator">
+  <div class="wrap split">
+    <div class="rv">
+      <p class="eyebrow">Calculator</p>
+      <h2 class="t">What would <b>you receive?</b></h2>
+      <p class="sub">Enter one invoice and move the sliders. The figures update as you go.</p>
+      <ul class="ticks">
+        <li>See the advance, the balance and the lender's fee.</li>
+        <li>Compare 60, 90 and 120 day terms.</li>
+        <li>Weigh the fee against the profit on your next order.</li>
       </ul>
     </div>
-
-    <form class="calc" id="calc" aria-labelledby="calc-h" onsubmit="return false">
-      <h2 id="calc-h">What would you receive?</h2>
-      <p class="hint">Move the sliders to see an illustration for one invoice.</p>
-
+    <form class="calc rv s1" id="calc" aria-label="Invoice finance calculator" onsubmit="return false">
+      <h3>One invoice, illustrated</h3>
+      <p class="hint">Example figures only.</p>
       <div class="field">
         <label for="inv">Invoice value</label>
         <div class="money"><span>Rs</span><input id="inv" inputmode="numeric" value="50,00,000" aria-describedby="calc-note"></div>
       </div>
-      <div class="field">
-        <label for="days">Days until your buyer pays <output id="daysO">90</output></label>
-        <input type="range" id="days" min="30" max="180" step="15" value="90">
-      </div>
-      <div class="field">
-        <label for="adv">Advance paid on shipment <output id="advO">80%</output></label>
-        <input type="range" id="adv" min="60" max="90" step="5" value="80">
-      </div>
-      <div class="field">
-        <label for="rate">Lender's fee per month <output id="rateO">1.2%</output></label>
-        <input type="range" id="rate" min="0.8" max="2" step="0.1" value="1.2">
-      </div>
-
+      <div class="field"><label for="days">Days until your buyer pays <output id="daysO">90</output></label><input type="range" id="days" min="30" max="180" step="15" value="90"></div>
+      <div class="field"><label for="adv">Advance paid on shipment <output id="advO">80%</output></label><input type="range" id="adv" min="60" max="90" step="5" value="80"></div>
+      <div class="field"><label for="rate">Lender's fee per month <output id="rateO">1.2%</output></label><input type="range" id="rate" min="0.8" max="2" step="0.1" value="1.2"></div>
       <div class="result" aria-live="polite">
         <div><span>Paid to you within days of shipping</span><strong id="rAdv"></strong></div>
         <div><span>Paid to you when the buyer pays</span><strong id="rBal"></strong></div>
         <div><span>Lender's fee</span><strong id="rFee"></strong></div>
         <div class="bar2" aria-hidden="true"><i class="a" id="bA"></i><i class="b" id="bB"></i><i class="c" id="bC"></i></div>
-        <div class="legend" aria-hidden="true"><span><i style="background:#13315c"></i>Advance</span><span><i style="background:#6f93c4"></i>Balance</span><span><i style="background:#e0a82e"></i>Fee</span></div>
+        <div class="legend" aria-hidden="true"><span><i style="background:#11444f"></i>Advance</span><span><i style="background:#6fb3ad"></i>Balance</span><span><i style="background:#f0b23e"></i>Fee</span></div>
         <div class="big"><span>You receive in total</span><strong id="rTot"></strong></div>
       </div>
       <p class="small" id="calc-note">Illustration only. The lender sets the actual advance, fee and any set-up charge, and confirms them in writing before you sign.</p>
     </form>
   </div>
-</div>
+</section>
 
 <section id="check">
   <div class="wrap">
-    <h2 class="t">Do I qualify?</h2>
-    <p class="sub">Answer five quick questions. Nothing is sent anywhere; the answer is worked out on this page.</p>
-    <div class="quiz">
+    <p class="eyebrow rv">Eligibility</p>
+    <h2 class="t rv">Do I <b>qualify?</b></h2>
+    <p class="sub rv">Answer five quick questions. Nothing is sent anywhere; the answer is worked out on this page.</p>
+    <div class="quiz rv s1">
       <div id="questions"></div>
       <aside class="verdict" id="verdict" aria-live="polite">
         <div class="meter" aria-hidden="true"><i id="meter"></i></div>
@@ -261,21 +476,20 @@
 
 <section class="alt" id="cycles">
   <div class="wrap">
-    <h2 class="t">How trade payments work</h2>
-    <p class="sub">Pick a payment method and step through it. The highlighted boxes show who acts at each step.</p>
-    <div class="tabs" role="tablist" aria-label="Payment methods" id="tabs"></div>
-    <div class="stage" role="tabpanel" id="stage" aria-live="polite">
-      <p class="about" id="about"></p>
-      <div class="actors" id="actors"></div>
-      <div class="stepbox">
-        <div class="n" id="sN"></div>
-        <h3 id="sH"></h3>
-        <p id="sP"></p>
-      </div>
-      <div class="ctrl">
-        <button type="button" id="prev">Back</button>
-        <button type="button" id="next" class="primary">Next step</button>
-        <div class="dots" id="dots" aria-label="Steps"></div>
+    <p class="eyebrow rv">Learn</p>
+    <h2 class="t rv">How trade payments <b>work.</b></h2>
+    <p class="sub rv">Pick a payment method and step through it. The highlighted boxes show who acts at each step.</p>
+    <div class="rv s1">
+      <div class="tabs" role="tablist" aria-label="Payment methods" id="tabs"></div>
+      <div class="stage" role="tabpanel" id="stage" aria-live="polite">
+        <p class="about" id="about"></p>
+        <div class="actors" id="actors"></div>
+        <div class="stepbox"><div class="n" id="sN"></div><h3 id="sH"></h3><p id="sP"></p></div>
+        <div class="ctrl">
+          <button type="button" id="prev">Back</button>
+          <button type="button" id="next" class="primary">Next step</button>
+          <div class="dots" id="dots" aria-label="Steps"></div>
+        </div>
       </div>
     </div>
   </div>
@@ -283,8 +497,9 @@
 
 <section id="glossary">
   <div class="wrap">
-    <h2 class="t">Trade finance glossary</h2>
-    <p class="sub">The words banks and lenders use, in plain language. Type to search.</p>
+    <p class="eyebrow rv">Reference</p>
+    <h2 class="t rv">Trade finance <b>glossary.</b></h2>
+    <p class="sub rv">The words banks and lenders use, in plain language. Type to search.</p>
     <input class="search" id="gq" type="search" placeholder="Search a term, for example usance or MT700" aria-label="Search the glossary">
     <div class="filters" id="gf" role="group" aria-label="Filter by topic"></div>
     <div class="gl" id="gl"></div>
@@ -294,9 +509,10 @@
 
 <section class="alt" id="safety">
   <div class="wrap">
-    <h2 class="t">Stay safe: offers to walk away from</h2>
-    <p class="sub">Exporters and importers lose money every year to instruments that no bank will accept. These are the offers we do not handle, and why.</p>
-    <div class="cols">
+    <p class="eyebrow rv">Stay safe</p>
+    <h2 class="t rv">Offers to <b>walk away from.</b></h2>
+    <p class="sub rv">Exporters and importers lose money every year to instruments that no bank will accept. These are the offers we do not handle, and why.</p>
+    <div class="cols rv s1">
       <div id="flags"></div>
       <div class="panel">
         <h3>How to check an instrument before paying anyone</h3>
@@ -314,39 +530,30 @@
 
 <section>
   <div class="wrap">
-    <h2 class="t">What we do, and what we do not</h2>
-    <p class="sub">We are an introducer and adviser, not a lender.</p>
-    <div class="cols">
-      <div class="panel">
-        <h3>We do</h3>
-        <ul>
-          <li>Introduce exporters to regulated export finance companies and banks.</li>
-          <li>Help you prepare and submit the lender's application.</li>
-          <li>Tell you plainly when financing is not right for you.</li>
-          <li>Explain letters of credit, guarantees and payment terms in simple words.</li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>We do not</h3>
-        <ul>
-          <li>Lend money, or hold or transfer client funds.</li>
-          <li>Arrange guarantees, standby letters of credit or proof of funds from offshore or unrated institutions.</li>
-          <li>Promise approval. Only the lender can approve a facility.</li>
-          <li>Charge exporters any fee.</li>
-        </ul>
-      </div>
+    <p class="eyebrow rv">Our role</p>
+    <h2 class="t rv">What we do, and <b>what we do not.</b></h2>
+    <p class="sub rv">We are an introducer and adviser, not a lender.</p>
+    <div class="cols rv s1">
+      <div class="panel"><h3>We do</h3><ul>
+        <li>Introduce exporters to regulated export finance companies and banks.</li>
+        <li>Help you prepare and submit the lender's application.</li>
+        <li>Tell you plainly when financing is not right for you.</li>
+        <li>Explain letters of credit, guarantees and payment terms in simple words.</li></ul></div>
+      <div class="panel"><h3>We do not</h3><ul>
+        <li>Lend money, or hold or transfer client funds.</li>
+        <li>Arrange guarantees, standby letters of credit or proof of funds from offshore or unrated institutions.</li>
+        <li>Promise approval. Only the lender can approve a facility.</li>
+        <li>Charge exporters any fee.</li></ul></div>
     </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2 class="t">Talk to us</h2>
-    <p>One short call is enough to tell you whether a lender is likely to approve you. Have three things ready: your main export markets, your largest buyers, and their usual payment terms.</p>
-    <div class="box">
-      <strong>Contact details are being set up.</strong><br>
-      Our phone number and email address will be listed here shortly.
-    </div>
+    <p class="eyebrow rv" style="color:#37c2b4">Contact</p>
+    <h2 class="t rv" style="color:#fff">Talk to <b>us.</b></h2>
+    <p class="rv">One short call is enough to tell you whether a lender is likely to approve you. Have three things ready: your main export markets, your largest buyers, and their usual payment terms.</p>
+    <div class="box rv s1"><strong>Contact details are being set up.</strong><br>Our phone number and email address will be listed here shortly.</div>
   </div>
 </section>
 
@@ -355,7 +562,7 @@
 <footer>
   <div class="wrap">
     <p>Sealane Global is an advisory firm being set up in India. This is a preview site.</p>
-    <p>Sealane Global is not a bank or lender. Financing is provided by third-party lenders subject to their approval and terms. Sealane Global receives a commission from the lender. The calculator, checker and explanations on this page are general information, not financial or legal advice.</p>
+    <p>Sealane Global is not a bank or lender. Financing is provided by third-party lenders subject to their approval and terms. Sealane Global receives a commission from the lender. The animation, calculator, checker and explanations on this page are general information with example figures, not financial or legal advice.</p>
   </div>
 </footer>
 
@@ -651,6 +858,145 @@
     fw.appendChild(d);
   });
 })();
+
 </script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var SVG = "http://www.w3.org/2000/svg";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var inr = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
+
+  /* ---------- Nav turns solid after the hero starts scrolling ---------- */
+  var bar = $("bar");
+  function onScroll() { bar.classList.toggle("solid", window.scrollY > 40); }
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  /* ---------- Containers on the ship ---------- */
+  var cols = ["#d9532f", "#e88a2a", "#2f6fb3", "#3aa0a8", "#c8372d", "#e6c04a", "#2d8a57", "#8d3b2b", "#e9eef0", "#1f4e8c", "#f08a3c"];
+  var boxes = $("boxes"), seed = 11;
+  function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
+  for (var r = 0; r < 14; r++) {
+    for (var c = 0; c < 4; c++) {
+      if (r === 0 && (c === 0 || c === 3)) continue;
+      var b = document.createElementNS(SVG, "rect");
+      b.setAttribute("x", -48 + c * 24); b.setAttribute("y", -214 + r * 29);
+      b.setAttribute("width", 22); b.setAttribute("height", 27); b.setAttribute("rx", 1.5);
+      b.setAttribute("fill", cols[Math.floor(rnd() * cols.length)]);
+      boxes.appendChild(b);
+      var l = document.createElementNS(SVG, "rect");
+      l.setAttribute("x", -48 + c * 24); l.setAttribute("y", -214 + r * 29 + 13);
+      l.setAttribute("width", 22); l.setAttribute("height", 1.2); l.setAttribute("fill", "rgba(0,0,0,0.28)");
+      boxes.appendChild(l);
+    }
+  }
+
+  /* ---------- Sector marquee (sectors taken from the firm's exporter research list) ---------- */
+  var SECTORS = ["Basmati rice", "Knitwear and garments", "Home textiles", "Carpets and rugs", "Hand tools", "Auto components", "Bicycle parts", "Pharmaceuticals", "Scientific instruments", "Sports goods", "Leather and footwear", "Brassware and handicrafts", "Spices", "Seafood", "Tea and coffee", "Specialty chemicals", "Ceramics and tiles", "Engineering goods"];
+  var track = $("track");
+  for (var k = 0; k < 2; k++) SECTORS.forEach(function (s) { var e = document.createElement("span"); e.textContent = s; if (k) e.setAttribute("aria-hidden", "true"); track.appendChild(e); });
+
+  /* ---------- Reveal on scroll ---------- */
+  var rv = document.querySelectorAll(".rv");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    rv.forEach(function (e) { io.observe(e); });
+  } else { rv.forEach(function (e) { e.classList.add("in"); }); }
+
+  /* ---------- Money flow animation ---------- */
+  var FLOW = [
+    { t: "Sealane introduces the exporter", d: "We match the exporter with a regulated lender and help with the application. The lender checks the exporter and the buyer and sets a limit.", lanes: ["L_intro1", "L_intro2"], nodes: ["exporter", "sealane", "lender"], tok: ["", "#37c2b4"], recv: 0, day: "Before shipment" },
+    { t: "Exporter ships the goods", d: "Goods and a Rs 50,00,000 invoice go to the overseas buyer on 90-day credit terms.", lanes: ["L_goods"], nodes: ["exporter", "buyer"], tok: ["\u25A0", "#37c2b4"], recv: 0, day: "Day 0" },
+    { t: "Invoice goes to the lender", d: "The exporter uploads the invoice and shipping documents to the lender.", lanes: ["L_doc"], nodes: ["exporter", "lender"], tok: ["\u2261", "#ffffff"], recv: 0, day: "Day 1" },
+    { t: "Lender pays the advance", d: "The lender pays 80% of the invoice, Rs 40,00,000, straight into the exporter's bank account.", lanes: ["L_adv"], nodes: ["lender", "exporter"], tok: ["Rs", "#f0b23e"], recv: 4000000, day: "Day 2" },
+    { t: "Buyer pays on the due date", d: "The overseas buyer pays the full Rs 50,00,000 to the lender.", lanes: ["L_pay"], nodes: ["buyer", "lender"], tok: ["Rs", "#f0b23e"], recv: 4000000, day: "Day 90" },
+    { t: "Lender releases the balance", d: "The lender keeps its fee of about Rs 1,44,000 and pays the remaining Rs 8,56,000 to the exporter.", lanes: ["L_adv"], nodes: ["lender", "exporter"], tok: ["Rs", "#f0b23e"], recv: 4856000, day: "Day 91" },
+    { t: "Lender pays Sealane's commission", d: "Our fee comes out of the lender's own earnings. The exporter pays Sealane Global nothing.", lanes: ["L_fee"], nodes: ["lender", "sealane"], tok: ["Rs", "#f0b23e"], recv: 4856000, day: "Later" }
+  ];
+  var list = $("fsteps"), token = $("token"), tkBg = $("tk_bg"), tkTx = $("tk_tx");
+  var cur = -1, playing = !reduce, raf = 0, timer = 0, shown = 0, visible = false, started = false;
+
+  FLOW.forEach(function (s, i) {
+    var li = document.createElement("li");
+    var n = document.createElement("span"); n.className = "num"; n.textContent = i + 1;
+    var w = document.createElement("div");
+    var st = document.createElement("strong"); st.textContent = s.t;
+    var d = document.createElement("span"); d.className = "d"; d.textContent = s.d;
+    w.appendChild(st); w.appendChild(d); li.appendChild(n); li.appendChild(w);
+    li.tabIndex = 0; li.setAttribute("role", "button");
+    function go() { playing = false; $("fPlay").textContent = "Play"; run(i); }
+    li.addEventListener("click", go);
+    li.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    list.appendChild(li);
+  });
+
+  function countTo(v) {
+    var from = shown, t0 = performance.now();
+    if (reduce || from === v) { shown = v; $("mRecv").textContent = "Rs " + inr.format(v); return; }
+    (function tick(now) {
+      var p = Math.min(1, (now - t0) / 900), e = 1 - Math.pow(1 - p, 3);
+      shown = Math.round(from + (v - from) * e);
+      $("mRecv").textContent = "Rs " + inr.format(shown);
+      if (p < 1) requestAnimationFrame(tick);
+    })(t0);
+  }
+  function clearMarks() {
+    document.querySelectorAll(".lane.on").forEach(function (e) { e.classList.remove("on"); });
+    document.querySelectorAll(".node.on").forEach(function (e) { e.classList.remove("on"); });
+  }
+  function run(i) {
+    cancelAnimationFrame(raf); clearTimeout(timer);
+    cur = i; var s = FLOW[i];
+    clearMarks();
+    Array.prototype.forEach.call(list.children, function (li, j) { li.className = j === i ? "on" : (j < i ? "done" : ""); });
+    s.nodes.forEach(function (n) { $("N_" + n).classList.add("on"); });
+    s.lanes.forEach(function (l) { $(l).classList.add("on"); });
+    $("mDay").textContent = s.day;
+    var before = i > 0 ? FLOW[i - 1].recv : 0;
+    if (shown !== before && s.recv !== before) { shown = before; }
+    tkBg.setAttribute("fill", s.tok[1]); tkTx.textContent = s.tok[0];
+    tkTx.setAttribute("font-size", s.tok[0] === "Rs" ? 20 : 26);
+    if (reduce) { token.classList.remove("show"); countTo(s.recv); return; }
+    var paths = s.lanes.map(function (l) { return $(l); });
+    var lens = paths.map(function (p) { return p.getTotalLength(); });
+    var total = lens.reduce(function (a, b) { return a + b; }, 0);
+    var dur = 1500 + total * 1.6, t0 = performance.now();
+    token.classList.add("show");
+    (function frame(now) {
+      var p = Math.min(1, (now - t0) / dur);
+      var e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+      var dist = e * total, k = 0;
+      while (k < lens.length - 1 && dist > lens[k]) { dist -= lens[k]; k++; }
+      var pt = paths[k].getPointAtLength(Math.min(dist, lens[k]));
+      token.setAttribute("transform", "translate(" + pt.x + "," + pt.y + ")");
+      if (p < 1) { raf = requestAnimationFrame(frame); return; }
+      countTo(s.recv);
+      timer = setTimeout(function () {
+        token.classList.remove("show");
+        if (playing && visible) timer = setTimeout(function () { run((i + 1) % FLOW.length); }, i === FLOW.length - 1 ? 2200 : 500);
+      }, 900);
+    })(t0);
+  }
+  $("fPlay").addEventListener("click", function () {
+    playing = !playing; this.textContent = playing ? "Pause" : "Play";
+    if (playing) run(cur < 0 ? 0 : (cur + 1) % FLOW.length);
+  });
+  $("fReplay").addEventListener("click", function () { shown = 0; playing = !reduce; $("fPlay").textContent = playing ? "Pause" : "Play"; run(0); });
+  if (reduce) $("fPlay").textContent = "Play";
+
+  var board = document.querySelector(".board");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      visible = es[0].isIntersecting;
+      if (visible && !started) { started = true; run(0); }
+      else if (visible && playing && cur >= 0) { run(cur); }
+    }, { threshold: 0.35 }).observe(board);
+  } else { visible = true; run(0); }
+})();
+</script>
+
 </body>
 </html>
