@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sealane Global | Get paid for your exports in days, not months</title>
+<meta name="description" content="Sealane Global helps Indian exporters turn unpaid export invoices into working capital through regulated lenders, without pledging property.">
+<!-- Temporary preview site: keep out of search engines until the name and domain are confirmed. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b2545'/%3E%3Cpath d='M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0' fill='none' stroke='%23e0a82e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --navy: #0b2545;
+    --navy-2: #13315c;
+    --ink: #1b2430;
+    --muted: #5b6676;
+    --line: #dfe5ec;
+    --paper: #ffffff;
+    --wash: #f4f7fa;
+    --gold: #e0a82e;
+    --gold-ink: #7a5600;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  a { color: var(--navy-2); }
+
+  header.bar { background: var(--navy); color: #fff; }
+  header.bar .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.02em; font-size: 20px; }
+  .brand svg { width: 34px; height: 34px; flex: none; }
+  .brand span span { color: var(--gold); }
+  nav a { color: #d7e0ec; text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav a:hover { color: #fff; }
+
+  .hero { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 72px 0 84px; }
+  .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; margin: 0 0 18px; max-width: 16ch; letter-spacing: -0.01em; }
+  .hero p.lead { font-size: clamp(17px, 2vw, 20px); color: #d7e0ec; max-width: 56ch; margin: 0 0 30px; }
+  .btn { display: inline-block; background: var(--gold); color: #1d1400; font-weight: 700; text-decoration: none; padding: 14px 24px; border-radius: 8px; }
+  .btn:hover { filter: brightness(1.05); }
+  .btn:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+  section { padding: 64px 0; }
+  section.alt { background: var(--wash); }
+  h2 { font-size: clamp(24px, 3vw, 32px); margin: 0 0 8px; color: var(--navy); letter-spacing: -0.01em; }
+  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 62ch; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .card h3 { margin: 0 0 8px; font-size: 19px; color: var(--navy); }
+  .card p { margin: 0; color: var(--muted); }
+
+  ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: 16px; }
+  ol.steps li { counter-increment: step; display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  ol.steps li::before { content: counter(step); width: 44px; height: 44px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; display: grid; place-items: center; }
+  ol.steps strong { display: block; color: var(--navy); }
+  ol.steps span { color: var(--muted); }
+
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .two h3 { margin: 0 0 10px; color: var(--navy); font-size: 19px; }
+  .two ul { margin: 0; padding-left: 20px; color: var(--ink); }
+  .two li { margin-bottom: 8px; }
+  .note { margin-top: 24px; color: var(--muted); }
+
+  .plain > * { max-width: 70ch; }
+  .plain p { margin: 0 0 14px; }
+  .plain ul { padding-left: 20px; margin: 0; }
+  .plain li { margin-bottom: 10px; }
+
+  .contact { background: var(--navy); color: #fff; }
+  .contact h2 { color: #fff; }
+  .contact p { color: #d7e0ec; max-width: 60ch; }
+  .contact .box { margin-top: 20px; border: 1px solid rgba(255,255,255,0.25); border-radius: 12px; padding: 20px 24px; max-width: 520px; }
+  .contact .box strong { color: var(--gold); }
+
+  footer { background: #071a31; color: #9fb0c6; font-size: 14px; padding: 28px 0; }
+  footer p { margin: 0 0 6px; max-width: 90ch; }
+
+  @media (max-width: 640px) {
+    nav { display: none; }
+    .hero { padding: 52px 0 60px; }
+    section { padding: 48px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Sealane Global home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#13315c"/><path d="M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0" fill="none" stroke="#e0a82e" stroke-width="5" stroke-linecap="round"/></svg>
+      <span>Sealane <span>Global</span></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#who">Who it is for</a>
+      <a href="#cost">Cost</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Get paid for your exports in days, not months.</h1>
+    <p class="lead">Sealane Global helps Indian exporters turn unpaid export invoices into working capital through regulated lenders, without pledging property.</p>
+    <a class="btn" href="#contact">Check if you qualify</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="cards">
+      <div class="card">
+        <h3>Paid early</h3>
+        <p>Receive most of your invoice value within days of shipping, instead of waiting 60 to 120 days for your buyer.</p>
+      </div>
+      <div class="card">
+        <h3>No property as security</h3>
+        <p>The financing is based on your overseas buyer and your shipment, not on your land or building.</p>
+      </div>
+      <div class="card">
+        <h3>No charge from us</h3>
+        <p>We are paid by the lender when your facility is used. You pay Sealane Global nothing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Five steps, and the money never passes through us.</p>
+    <ol class="steps">
+      <li><div><strong>Talk to us</strong><span>Tell us what you export, who your buyers are and how long they take to pay.</span></div></li>
+      <li><div><strong>We match you with a lender</strong><span>We introduce you to a regulated export finance company or bank that fits your buyers and shipment size, and help you with the application.</span></div></li>
+      <li><div><strong>The lender decides</strong><span>The lender checks your business and your buyer and sets a limit. Approval is the lender's decision alone.</span></div></li>
+      <li><div><strong>Ship and get paid</strong><span>After you ship, you upload the invoice. The lender pays you an advance directly into your bank account.</span></div></li>
+      <li><div><strong>Your buyer pays on the due date</strong><span>The lender deducts its fee and sends you the balance.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <h2>Who this is for</h2>
+    <p class="sub">We will tell you plainly if we think it is not right for you.</p>
+    <div class="two">
+      <div class="card">
+        <h3>It usually works well if</h3>
+        <ul>
+          <li>You export on credit terms of 45 days or more.</li>
+          <li>Your buyers are established companies in the US, UK, Europe, Canada, Australia or the Gulf.</li>
+          <li>Your bank limit has not kept up with your orders.</li>
+          <li>You are turning down or delaying orders because cash is stuck in unpaid invoices.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>It is usually not a fit if</h3>
+        <ul>
+          <li>You are paid in advance or at sight.</li>
+          <li>You have not yet completed your first export shipments.</li>
+          <li>You already have unused, lower-cost bank export credit.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="cost">
+  <div class="wrap plain">
+    <h2>What it costs</h2>
+    <p>The lender charges a fee for the days your money is advanced, and usually a one-time set-up fee. The lender will give you the exact rate in writing before you sign anything.</p>
+    <p>This kind of financing normally costs more than bank export credit. It makes sense when the profit on the orders you can now accept is larger than the fee.</p>
+    <p><strong>Sealane Global does not charge exporters.</strong> We do not ask for any upfront payment, at any stage.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap plain">
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not lend money, and we do not hold or transfer client funds.</li>
+      <li>We do not arrange bank guarantees, standby letters of credit or "proof of funds" from offshore or unrated institutions.</li>
+      <li>We do not promise approval. Only the lender can approve a facility.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Check if you qualify</h2>
+    <p>One short call is enough to tell you whether a lender is likely to approve you. Have three things ready: your main export markets, your largest buyers, and their usual payment terms.</p>
+    <div class="box">
+      <strong>Contact details are being set up.</strong><br>
+      Our phone number and email address will be listed here shortly.
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Sealane Global is an advisory firm being set up in India. This is a preview site.</p>
+    <p>Sealane Global is not a bank or lender. Financing is provided by third-party lenders subject to their approval and terms. Sealane Global receives a commission from the lender.</p>
+  </div>
+</footer>
+
+</body>
+</html>
