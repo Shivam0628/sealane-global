@@ -18,8 +18,13 @@
     --paper: #ffffff;
     --wash: #f4f7fa;
     --gold: #e0a82e;
-    --gold-ink: #7a5600;
-    --max: 1080px;
+    --good: #1f7a4d;
+    --good-bg: #e6f4ec;
+    --warn: #8a5a00;
+    --warn-bg: #fdf3da;
+    --bad: #a3322a;
+    --bad-bg: #fbe9e7;
+    --max: 1100px;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -33,63 +38,142 @@
   }
   .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   a { color: var(--navy-2); }
+  button, input, select { font: inherit; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
-  header.bar { background: var(--navy); color: #fff; }
-  header.bar .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; gap: 16px; }
+  header.bar { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 20; }
+  header.bar .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 14px; padding-bottom: 14px; gap: 16px; }
   .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.02em; font-size: 20px; }
   .brand svg { width: 34px; height: 34px; flex: none; }
-  .brand span span { color: var(--gold); }
-  nav a { color: #d7e0ec; text-decoration: none; margin-left: 22px; font-size: 15px; }
+  .brand b { color: var(--gold); font-weight: 700; }
+  nav a { color: #d7e0ec; text-decoration: none; margin-left: 20px; font-size: 15px; }
   nav a:hover { color: #fff; }
 
-  .hero { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 72px 0 84px; }
-  .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; margin: 0 0 18px; max-width: 16ch; letter-spacing: -0.01em; }
-  .hero p.lead { font-size: clamp(17px, 2vw, 20px); color: #d7e0ec; max-width: 56ch; margin: 0 0 30px; }
-  .btn { display: inline-block; background: var(--gold); color: #1d1400; font-weight: 700; text-decoration: none; padding: 14px 24px; border-radius: 8px; }
-  .btn:hover { filter: brightness(1.05); }
-  .btn:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .hero { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 56px 0 64px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+  .hero h1 { font-size: clamp(32px, 4.4vw, 50px); line-height: 1.12; margin: 0 0 18px; letter-spacing: -0.01em; }
+  .hero p.lead { font-size: clamp(17px, 1.8vw, 20px); color: #d7e0ec; margin: 0 0 26px; max-width: 48ch; }
+  .btn { display: inline-block; background: var(--gold); color: #1d1400; font-weight: 700; text-decoration: none; padding: 13px 22px; border-radius: 8px; border: 0; cursor: pointer; }
+  .btn:hover { filter: brightness(1.06); }
+  .btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.45); margin-left: 10px; }
+  .points { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 8px; color: #d7e0ec; font-size: 16px; }
+  .points li::before { content: "\2713"; color: var(--gold); font-weight: 700; margin-right: 10px; }
 
-  section { padding: 64px 0; }
+  /* Calculator */
+  .calc { background: #fff; color: var(--ink); border-radius: 14px; padding: 24px; box-shadow: 0 18px 40px rgba(0,0,0,0.25); }
+  .calc h2 { margin: 0 0 4px; font-size: 21px; color: var(--navy); }
+  .calc p.hint { margin: 0 0 16px; color: var(--muted); font-size: 14.5px; }
+  .field { margin-bottom: 14px; }
+  .field label { display: flex; justify-content: space-between; font-size: 14.5px; color: var(--muted); margin-bottom: 4px; }
+  .field label output { color: var(--navy); font-weight: 700; }
+  input[type=range] { width: 100%; accent-color: var(--navy-2); }
+  .money { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .money span { padding: 9px 12px; background: var(--wash); color: var(--muted); border-right: 1px solid var(--line); }
+  .money input { border: 0; padding: 9px 12px; width: 100%; font-weight: 700; color: var(--navy); min-width: 0; }
+  .money input:focus { outline: none; }
+  .money:focus-within { outline: 3px solid var(--gold); outline-offset: 2px; }
+  .result { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 14px; display: grid; gap: 8px; }
+  .result div { display: flex; justify-content: space-between; gap: 12px; font-size: 15.5px; }
+  .result div span:first-child { color: var(--muted); }
+  .result div strong { font-variant-numeric: tabular-nums; }
+  .result .big { font-size: 18px; padding-top: 8px; border-top: 1px dashed var(--line); }
+  .result .big strong { color: var(--good); }
+  .bar2 { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--line); margin: 4px 0 2px; }
+  .bar2 i { display: block; height: 100%; transition: width 0.25s ease; }
+  .bar2 .a { background: var(--navy-2); } .bar2 .b { background: #6f93c4; } .bar2 .c { background: var(--gold); }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
+  .result .bar2 { justify-content: flex-start; gap: 0; }
+  .result .legend { justify-content: flex-start; gap: 14px; font-size: 13px; }
+  .small { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
+
+  section { padding: 64px 0; scroll-margin-top: 60px; }
   section.alt { background: var(--wash); }
-  h2 { font-size: clamp(24px, 3vw, 32px); margin: 0 0 8px; color: var(--navy); letter-spacing: -0.01em; }
-  p.sub { color: var(--muted); margin: 0 0 32px; max-width: 62ch; }
+  h2.t { font-size: clamp(24px, 3vw, 32px); margin: 0 0 8px; color: var(--navy); letter-spacing: -0.01em; }
+  p.sub { color: var(--muted); margin: 0 0 28px; max-width: 64ch; }
 
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
-  .card h3 { margin: 0 0 8px; font-size: 19px; color: var(--navy); }
-  .card p { margin: 0; color: var(--muted); }
+  /* Eligibility checker */
+  .quiz { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: start; }
+  .q { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+  .q p { margin: 0 0 10px; font-weight: 600; color: var(--navy); }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { border: 1px solid var(--line); background: var(--paper); color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 15px; }
+  .chip:hover { border-color: var(--navy-2); }
+  .chip[aria-pressed=true] { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .verdict { position: sticky; top: 84px; border-radius: 12px; padding: 22px; border: 1px solid var(--line); background: var(--paper); }
+  .verdict h3 { margin: 0 0 8px; font-size: 20px; }
+  .verdict p { margin: 0 0 10px; }
+  .verdict ul { margin: 0; padding-left: 20px; }
+  .verdict.good { background: var(--good-bg); border-color: #b7dcc6; } .verdict.good h3 { color: var(--good); }
+  .verdict.maybe { background: var(--warn-bg); border-color: #efd699; } .verdict.maybe h3 { color: var(--warn); }
+  .verdict.no { background: var(--bad-bg); border-color: #efc2bd; } .verdict.no h3 { color: var(--bad); }
+  .meter { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin-bottom: 14px; }
+  .meter i { display: block; height: 100%; width: 0; background: var(--navy-2); transition: width 0.25s ease; }
 
-  ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: 16px; }
-  ol.steps li { counter-increment: step; display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
-  ol.steps li::before { content: counter(step); width: 44px; height: 44px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; display: grid; place-items: center; }
-  ol.steps strong { display: block; color: var(--navy); }
-  ol.steps span { color: var(--muted); }
+  /* Cycle explorer */
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .tab { border: 1px solid var(--line); background: var(--paper); padding: 9px 16px; border-radius: 8px; cursor: pointer; color: var(--ink); }
+  .tab[aria-selected=true] { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .stage { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .stage > p.about { margin: 0 0 18px; color: var(--muted); }
+  .actors { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 18px; }
+  .actor { border: 2px solid var(--line); border-radius: 10px; padding: 12px 10px; text-align: center; color: var(--muted); background: var(--wash); transition: all 0.2s ease; font-size: 15px; }
+  .actor small { display: block; font-size: 12.5px; }
+  .actor.on { border-color: var(--gold); background: #fff8e6; color: var(--navy); font-weight: 700; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(224,168,46,0.25); }
+  .stepbox { border-left: 4px solid var(--gold); padding: 6px 0 6px 16px; min-height: 96px; }
+  .stepbox .n { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .stepbox h3 { margin: 2px 0 6px; color: var(--navy); font-size: 20px; }
+  .stepbox p { margin: 0; }
+  .ctrl { display: flex; align-items: center; gap: 12px; margin-top: 18px; flex-wrap: wrap; }
+  .ctrl button { border: 1px solid var(--navy); background: var(--paper); color: var(--navy); padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+  .ctrl button.primary { background: var(--navy); color: #fff; }
+  .ctrl button:disabled { opacity: 0.4; cursor: default; }
+  .dots { display: flex; gap: 6px; flex-wrap: wrap; }
+  .dots button { width: 30px; height: 30px; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); color: var(--muted); font-size: 13px; }
+  .dots button.cur { background: var(--gold); border-color: var(--gold); color: #1d1400; font-weight: 700; }
+  .dots button.done { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
 
-  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-  .two h3 { margin: 0 0 10px; color: var(--navy); font-size: 19px; }
-  .two ul { margin: 0; padding-left: 20px; color: var(--ink); }
-  .two li { margin-bottom: 8px; }
-  .note { margin-top: 24px; color: var(--muted); }
+  /* Glossary */
+  .search { width: 100%; max-width: 460px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .gl { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .term { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .term h3 { margin: 0 0 2px; font-size: 17.5px; color: var(--navy); }
+  .term .tag { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .term p { margin: 6px 0 0; font-size: 15.5px; }
+  .empty { color: var(--muted); }
 
-  .plain > * { max-width: 70ch; }
-  .plain p { margin: 0 0 14px; }
-  .plain ul { padding-left: 20px; margin: 0; }
-  .plain li { margin-bottom: 10px; }
+  /* Red flags */
+  details { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 0 18px; margin-bottom: 10px; }
+  details[open] { border-color: #efc2bd; }
+  summary { cursor: pointer; padding: 14px 0; font-weight: 600; color: var(--navy); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: "\2212"; }
+  details p { margin: 0 0 14px; }
+  .cols { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: start; }
+  .panel { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; }
+  .panel h3 { margin: 0 0 10px; color: var(--navy); font-size: 19px; }
+  .panel ol, .panel ul { margin: 0; padding-left: 20px; }
+  .panel li { margin-bottom: 8px; }
 
   .contact { background: var(--navy); color: #fff; }
-  .contact h2 { color: #fff; }
+  .contact h2.t { color: #fff; }
   .contact p { color: #d7e0ec; max-width: 60ch; }
   .contact .box { margin-top: 20px; border: 1px solid rgba(255,255,255,0.25); border-radius: 12px; padding: 20px 24px; max-width: 520px; }
   .contact .box strong { color: var(--gold); }
 
   footer { background: #071a31; color: #9fb0c6; font-size: 14px; padding: 28px 0; }
-  footer p { margin: 0 0 6px; max-width: 90ch; }
+  footer p { margin: 0 0 6px; max-width: 95ch; }
 
-  @media (max-width: 640px) {
+  @media (max-width: 860px) {
     nav { display: none; }
-    .hero { padding: 52px 0 60px; }
+    .hero .wrap, .quiz, .cols { grid-template-columns: 1fr; }
+    .verdict { position: static; }
     section { padding: 48px 0; }
+    .btn.ghost { margin: 10px 0 0; }
   }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 </style>
 </head>
 <body>
@@ -98,12 +182,13 @@
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Sealane Global home">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#13315c"/><path d="M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0" fill="none" stroke="#e0a82e" stroke-width="5" stroke-linecap="round"/></svg>
-      <span>Sealane <span>Global</span></span>
+      <span>Sealane <b>Global</b></span>
     </a>
     <nav aria-label="Sections">
-      <a href="#how">How it works</a>
-      <a href="#who">Who it is for</a>
-      <a href="#cost">Cost</a>
+      <a href="#check">Do I qualify?</a>
+      <a href="#cycles">How trade payments work</a>
+      <a href="#glossary">Glossary</a>
+      <a href="#safety">Stay safe</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -113,94 +198,150 @@
 
 <div class="hero">
   <div class="wrap">
-    <h1>Get paid for your exports in days, not months.</h1>
-    <p class="lead">Sealane Global helps Indian exporters turn unpaid export invoices into working capital through regulated lenders, without pledging property.</p>
-    <a class="btn" href="#contact">Check if you qualify</a>
+    <div>
+      <h1>Get paid for your exports in days, not months.</h1>
+      <p class="lead">Sealane Global introduces Indian exporters to regulated lenders who pay most of an export invoice soon after shipment, without property as security.</p>
+      <a class="btn" href="#check">Check if you qualify</a>
+      <a class="btn ghost" href="#cycles">See how it works</a>
+      <ul class="points">
+        <li>The lender pays you directly. Money never passes through us.</li>
+        <li>You pay Sealane Global nothing. The lender pays our fee.</li>
+        <li>No upfront charges, at any stage.</li>
+      </ul>
+    </div>
+
+    <form class="calc" id="calc" aria-labelledby="calc-h" onsubmit="return false">
+      <h2 id="calc-h">What would you receive?</h2>
+      <p class="hint">Move the sliders to see an illustration for one invoice.</p>
+
+      <div class="field">
+        <label for="inv">Invoice value</label>
+        <div class="money"><span>Rs</span><input id="inv" inputmode="numeric" value="50,00,000" aria-describedby="calc-note"></div>
+      </div>
+      <div class="field">
+        <label for="days">Days until your buyer pays <output id="daysO">90</output></label>
+        <input type="range" id="days" min="30" max="180" step="15" value="90">
+      </div>
+      <div class="field">
+        <label for="adv">Advance paid on shipment <output id="advO">80%</output></label>
+        <input type="range" id="adv" min="60" max="90" step="5" value="80">
+      </div>
+      <div class="field">
+        <label for="rate">Lender's fee per month <output id="rateO">1.2%</output></label>
+        <input type="range" id="rate" min="0.8" max="2" step="0.1" value="1.2">
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div><span>Paid to you within days of shipping</span><strong id="rAdv"></strong></div>
+        <div><span>Paid to you when the buyer pays</span><strong id="rBal"></strong></div>
+        <div><span>Lender's fee</span><strong id="rFee"></strong></div>
+        <div class="bar2" aria-hidden="true"><i class="a" id="bA"></i><i class="b" id="bB"></i><i class="c" id="bC"></i></div>
+        <div class="legend" aria-hidden="true"><span><i style="background:#13315c"></i>Advance</span><span><i style="background:#6f93c4"></i>Balance</span><span><i style="background:#e0a82e"></i>Fee</span></div>
+        <div class="big"><span>You receive in total</span><strong id="rTot"></strong></div>
+      </div>
+      <p class="small" id="calc-note">Illustration only. The lender sets the actual advance, fee and any set-up charge, and confirms them in writing before you sign.</p>
+    </form>
   </div>
 </div>
 
-<section>
+<section id="check">
   <div class="wrap">
-    <div class="cards">
-      <div class="card">
-        <h3>Paid early</h3>
-        <p>Receive most of your invoice value within days of shipping, instead of waiting 60 to 120 days for your buyer.</p>
+    <h2 class="t">Do I qualify?</h2>
+    <p class="sub">Answer five quick questions. Nothing is sent anywhere; the answer is worked out on this page.</p>
+    <div class="quiz">
+      <div id="questions"></div>
+      <aside class="verdict" id="verdict" aria-live="polite">
+        <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+        <h3 id="vH">Answer the questions</h3>
+        <div id="vB"><p>Your result will appear here as you go.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="cycles">
+  <div class="wrap">
+    <h2 class="t">How trade payments work</h2>
+    <p class="sub">Pick a payment method and step through it. The highlighted boxes show who acts at each step.</p>
+    <div class="tabs" role="tablist" aria-label="Payment methods" id="tabs"></div>
+    <div class="stage" role="tabpanel" id="stage" aria-live="polite">
+      <p class="about" id="about"></p>
+      <div class="actors" id="actors"></div>
+      <div class="stepbox">
+        <div class="n" id="sN"></div>
+        <h3 id="sH"></h3>
+        <p id="sP"></p>
       </div>
-      <div class="card">
-        <h3>No property as security</h3>
-        <p>The financing is based on your overseas buyer and your shipment, not on your land or building.</p>
-      </div>
-      <div class="card">
-        <h3>No charge from us</h3>
-        <p>We are paid by the lender when your facility is used. You pay Sealane Global nothing.</p>
+      <div class="ctrl">
+        <button type="button" id="prev">Back</button>
+        <button type="button" id="next" class="primary">Next step</button>
+        <div class="dots" id="dots" aria-label="Steps"></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="alt" id="how">
+<section id="glossary">
   <div class="wrap">
-    <h2>How it works</h2>
-    <p class="sub">Five steps, and the money never passes through us.</p>
-    <ol class="steps">
-      <li><div><strong>Talk to us</strong><span>Tell us what you export, who your buyers are and how long they take to pay.</span></div></li>
-      <li><div><strong>We match you with a lender</strong><span>We introduce you to a regulated export finance company or bank that fits your buyers and shipment size, and help you with the application.</span></div></li>
-      <li><div><strong>The lender decides</strong><span>The lender checks your business and your buyer and sets a limit. Approval is the lender's decision alone.</span></div></li>
-      <li><div><strong>Ship and get paid</strong><span>After you ship, you upload the invoice. The lender pays you an advance directly into your bank account.</span></div></li>
-      <li><div><strong>Your buyer pays on the due date</strong><span>The lender deducts its fee and sends you the balance.</span></div></li>
-    </ol>
+    <h2 class="t">Trade finance glossary</h2>
+    <p class="sub">The words banks and lenders use, in plain language. Type to search.</p>
+    <input class="search" id="gq" type="search" placeholder="Search a term, for example usance or MT700" aria-label="Search the glossary">
+    <div class="filters" id="gf" role="group" aria-label="Filter by topic"></div>
+    <div class="gl" id="gl"></div>
+    <p class="empty" id="ge" hidden>No term matches that search.</p>
   </div>
 </section>
 
-<section id="who">
+<section class="alt" id="safety">
   <div class="wrap">
-    <h2>Who this is for</h2>
-    <p class="sub">We will tell you plainly if we think it is not right for you.</p>
-    <div class="two">
-      <div class="card">
-        <h3>It usually works well if</h3>
-        <ul>
-          <li>You export on credit terms of 45 days or more.</li>
-          <li>Your buyers are established companies in the US, UK, Europe, Canada, Australia or the Gulf.</li>
-          <li>Your bank limit has not kept up with your orders.</li>
-          <li>You are turning down or delaying orders because cash is stuck in unpaid invoices.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>It is usually not a fit if</h3>
-        <ul>
-          <li>You are paid in advance or at sight.</li>
-          <li>You have not yet completed your first export shipments.</li>
-          <li>You already have unused, lower-cost bank export credit.</li>
-        </ul>
+    <h2 class="t">Stay safe: offers to walk away from</h2>
+    <p class="sub">Exporters and importers lose money every year to instruments that no bank will accept. These are the offers we do not handle, and why.</p>
+    <div class="cols">
+      <div id="flags"></div>
+      <div class="panel">
+        <h3>How to check an instrument before paying anyone</h3>
+        <ol>
+          <li><strong>Ask your own bank first.</strong> Show the draft to the trade desk of your bank and ask whether they will accept or advise it. If they will not, stop.</li>
+          <li><strong>Check the issuer.</strong> For use in India, the issuing or confirming bank should be an RBI authorised dealer or a well-rated international bank.</li>
+          <li><strong>Ask the beneficiary's bank.</strong> Your supplier's or buyer's bank must also be willing to accept the issuer.</li>
+          <li><strong>Read the claim wording.</strong> A guarantee that needs the issuer's own consent before it can be claimed protects nobody.</li>
+          <li><strong>Do not pay a fee to be "issued" first.</strong> Real bank charges are debited by your bank from your account, against your sanctioned limit.</li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<section class="alt" id="cost">
-  <div class="wrap plain">
-    <h2>What it costs</h2>
-    <p>The lender charges a fee for the days your money is advanced, and usually a one-time set-up fee. The lender will give you the exact rate in writing before you sign anything.</p>
-    <p>This kind of financing normally costs more than bank export credit. It makes sense when the profit on the orders you can now accept is larger than the fee.</p>
-    <p><strong>Sealane Global does not charge exporters.</strong> We do not ask for any upfront payment, at any stage.</p>
-  </div>
-</section>
-
 <section>
-  <div class="wrap plain">
-    <h2>What we do not do</h2>
-    <ul>
-      <li>We do not lend money, and we do not hold or transfer client funds.</li>
-      <li>We do not arrange bank guarantees, standby letters of credit or "proof of funds" from offshore or unrated institutions.</li>
-      <li>We do not promise approval. Only the lender can approve a facility.</li>
-    </ul>
+  <div class="wrap">
+    <h2 class="t">What we do, and what we do not</h2>
+    <p class="sub">We are an introducer and adviser, not a lender.</p>
+    <div class="cols">
+      <div class="panel">
+        <h3>We do</h3>
+        <ul>
+          <li>Introduce exporters to regulated export finance companies and banks.</li>
+          <li>Help you prepare and submit the lender's application.</li>
+          <li>Tell you plainly when financing is not right for you.</li>
+          <li>Explain letters of credit, guarantees and payment terms in simple words.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>We do not</h3>
+        <ul>
+          <li>Lend money, or hold or transfer client funds.</li>
+          <li>Arrange guarantees, standby letters of credit or proof of funds from offshore or unrated institutions.</li>
+          <li>Promise approval. Only the lender can approve a facility.</li>
+          <li>Charge exporters any fee.</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>Check if you qualify</h2>
+    <h2 class="t">Talk to us</h2>
     <p>One short call is enough to tell you whether a lender is likely to approve you. Have three things ready: your main export markets, your largest buyers, and their usual payment terms.</p>
     <div class="box">
       <strong>Contact details are being set up.</strong><br>
@@ -214,9 +355,302 @@
 <footer>
   <div class="wrap">
     <p>Sealane Global is an advisory firm being set up in India. This is a preview site.</p>
-    <p>Sealane Global is not a bank or lender. Financing is provided by third-party lenders subject to their approval and terms. Sealane Global receives a commission from the lender.</p>
+    <p>Sealane Global is not a bank or lender. Financing is provided by third-party lenders subject to their approval and terms. Sealane Global receives a commission from the lender. The calculator, checker and explanations on this page are general information, not financial or legal advice.</p>
   </div>
 </footer>
 
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var inr = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
+  function rs(n) { return "Rs " + inr.format(Math.round(n)); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  /* ---------- Calculator ---------- */
+  var inv = $("inv"), days = $("days"), adv = $("adv"), rate = $("rate");
+  function calc() {
+    var v = parseInt(inv.value.replace(/[^0-9]/g, ""), 10) || 0;
+    var d = +days.value, a = +adv.value / 100, r = +rate.value / 100;
+    var advance = v * a;
+    var fee = advance * r * (d / 30);
+    var balance = Math.max(0, v - advance - fee);
+    $("daysO").textContent = d;
+    $("advO").textContent = adv.value + "%";
+    $("rateO").textContent = (+rate.value).toFixed(1) + "%";
+    $("rAdv").textContent = rs(advance);
+    $("rBal").textContent = rs(balance);
+    $("rFee").textContent = rs(fee);
+    $("rTot").textContent = rs(advance + balance);
+    var t = v || 1;
+    $("bA").style.width = (advance / t * 100) + "%";
+    $("bB").style.width = (balance / t * 100) + "%";
+    $("bC").style.width = (fee / t * 100) + "%";
+  }
+  [days, adv, rate].forEach(function (x) { x.addEventListener("input", calc); });
+  inv.addEventListener("input", function () {
+    var n = parseInt(inv.value.replace(/[^0-9]/g, ""), 10);
+    inv.value = isNaN(n) ? "" : inr.format(Math.min(n, 9999999999));
+    calc();
+  });
+  calc();
+
+  /* ---------- Eligibility checker ---------- */
+  var QUESTIONS = [
+    { id: "ship", q: "Have you already completed export shipments?", a: [["Yes, regularly", 2], ["A few", 1], ["Not yet", -3]],
+      tip: "Lenders want to see some export history before they set a limit." },
+    { id: "terms", q: "How do your overseas buyers usually pay?", a: [["On credit, 45 days or more", 2], ["On credit, under 45 days", 1], ["Advance or at sight", -3]],
+      tip: "There must be an unpaid invoice to finance. Advance or sight payments leave nothing to fund." },
+    { id: "buyers", q: "Who are your main buyers?", a: [["Established companies", 2], ["A mix", 1], ["New or small buyers", 0]],
+      tip: "The lender is relying on your buyer to pay, so the buyer's standing matters most." },
+    { id: "market", q: "Where are most of your buyers?", a: [["US, UK, Europe, Canada, Australia", 2], ["Gulf or East Asia", 1], ["Elsewhere", 0]],
+      tip: "Each lender covers a set list of buyer countries. Coverage is widest for these markets." },
+    { id: "bank", q: "Is your bank limit enough for your orders?", a: [["No, it holds us back", 2], ["Just about", 1], ["Yes, with room to spare", -1]],
+      tip: "If you have spare bank credit, it is usually cheaper than invoice finance. Use that first." }
+  ];
+  var answers = {};
+  var qWrap = $("questions");
+  QUESTIONS.forEach(function (Q) {
+    var box = el("div", "q");
+    box.appendChild(el("p", null, Q.q));
+    var chips = el("div", "chips");
+    Q.a.forEach(function (opt, i) {
+      var b = el("button", "chip", opt[0]);
+      b.type = "button";
+      b.setAttribute("aria-pressed", "false");
+      b.addEventListener("click", function () {
+        answers[Q.id] = i;
+        Array.prototype.forEach.call(chips.children, function (c, j) { c.setAttribute("aria-pressed", j === i ? "true" : "false"); });
+        verdict();
+      });
+      chips.appendChild(b);
+    });
+    box.appendChild(chips);
+    qWrap.appendChild(box);
+  });
+  function verdict() {
+    var done = Object.keys(answers).length, total = QUESTIONS.length, score = 0, blockers = [], weak = [];
+    QUESTIONS.forEach(function (Q) {
+      if (!(Q.id in answers)) return;
+      var pts = Q.a[answers[Q.id]][1];
+      score += pts;
+      if (pts <= -3) blockers.push(Q.tip); else if (pts <= 0) weak.push(Q.tip);
+    });
+    $("meter").style.width = (done / total * 100) + "%";
+    var v = $("verdict"), h = $("vH"), b = $("vB");
+    b.textContent = "";
+    v.className = "verdict";
+    if (done < total && !blockers.length) {
+      h.textContent = done + " of " + total + " answered";
+      b.appendChild(el("p", null, "Keep going. Your result will appear here."));
+      return;
+    }
+    var list = el("ul");
+    if (blockers.length) {
+      v.classList.add("no");
+      h.textContent = "Probably not a fit right now";
+      b.appendChild(el("p", null, "Export invoice finance is unlikely to work for you at the moment:"));
+      blockers.forEach(function (t) { list.appendChild(el("li", null, t)); });
+      b.appendChild(list);
+      b.appendChild(el("p", null, "This can change as your business does. You are welcome to ask us again later."));
+    } else if (score >= 7) {
+      v.classList.add("good");
+      h.textContent = "You look like a good fit";
+      b.appendChild(el("p", null, "Exporters with your profile are usually worth putting in front of a lender. The lender still makes the final decision after checking you and your buyers."));
+      var a = el("a", "btn", "Talk to us"); a.href = "#contact"; b.appendChild(a);
+    } else {
+      v.classList.add("maybe");
+      h.textContent = "Possibly, with some gaps";
+      b.appendChild(el("p", null, "It may work, depending on the lender. These points will come up:"));
+      weak.forEach(function (t) { list.appendChild(el("li", null, t)); });
+      if (weak.length) b.appendChild(list);
+      var a2 = el("a", "btn", "Talk to us"); a2.href = "#contact"; b.appendChild(a2);
+    }
+  }
+
+  /* ---------- Cycle explorer ---------- */
+  var A = { buyer: "Buyer|importer", ibank: "Issuing bank|buyer's bank", sbank: "Beneficiary's bank|seller's bank", seller: "Seller|exporter", lender: "Lender|export finance company", bbank: "Buyer's own bank|collection" };
+  var CYCLES = [
+    { name: "Export invoice finance", actors: ["seller", "lender", "buyer"],
+      about: "This is the service we help with. No letter of credit is involved; the lender relies on the buyer's promise to pay the invoice.",
+      steps: [
+        ["Exporter gets a limit", "The exporter applies to a lender. The lender checks the exporter and the overseas buyer and sets a limit.", ["seller", "lender"]],
+        ["Goods are shipped", "The exporter ships to the buyer on the agreed credit terms, for example 90 days.", ["seller", "buyer"]],
+        ["Invoice is uploaded", "The exporter sends the invoice and shipping documents to the lender.", ["seller", "lender"]],
+        ["Lender pays the advance", "The lender pays most of the invoice value straight into the exporter's bank account, usually within days.", ["lender", "seller"]],
+        ["Buyer pays on the due date", "The buyer pays the full invoice amount to the lender.", ["buyer", "lender"]],
+        ["Balance is released", "The lender keeps its fee and pays the remaining balance to the exporter.", ["lender", "seller"]]
+      ] },
+    { name: "Sight LC", actors: ["buyer", "ibank", "sbank", "seller"],
+      about: "A sight letter of credit pays the seller as soon as correct documents are presented. The buyer must pay before receiving the documents.",
+      steps: [
+        ["LC is issued", "The issuing bank issues the letter of credit to the beneficiary's bank.", ["ibank", "sbank"]],
+        ["Seller is informed", "The beneficiary's bank tells the seller that the LC has arrived.", ["sbank", "seller"]],
+        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
+        ["Documents go to the seller's bank", "The seller hands the shipping documents to their bank.", ["seller", "sbank"]],
+        ["Documents are presented", "The beneficiary's bank sends the documents to the issuing bank by courier.", ["sbank", "ibank"]],
+        ["Documents are checked", "The issuing bank checks the documents against the LC and informs the buyer.", ["ibank", "buyer"]],
+        ["Buyer pays", "The buyer pays the full LC value to the issuing bank, or pays the beneficiary's bank directly, which then confirms by SWIFT.", ["buyer", "ibank", "sbank"]],
+        ["Documents are released", "Once full payment is received, the issuing bank releases the documents to the buyer.", ["ibank", "buyer"]],
+        ["Goods are collected", "The buyer presents the documents at the port or warehouse and takes the goods.", ["buyer"]]
+      ] },
+    { name: "Usance LC", actors: ["buyer", "ibank", "sbank", "seller"],
+      about: "A usance letter of credit gives the buyer time to pay after delivery, commonly 30, 60 or 90 days and sometimes up to 120.",
+      steps: [
+        ["LC is issued", "The issuing bank issues the letter of credit to the beneficiary's bank.", ["ibank", "sbank"]],
+        ["Seller is informed", "The beneficiary's bank tells the seller that the LC has arrived.", ["sbank", "seller"]],
+        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
+        ["Documents go to the seller's bank", "The seller hands the shipping documents to their bank.", ["seller", "sbank"]],
+        ["Documents are presented", "The beneficiary's bank sends the documents to the issuing bank by courier.", ["sbank", "ibank"]],
+        ["Documents are checked", "The issuing bank checks the documents and informs the buyer.", ["ibank", "buyer"]],
+        ["Payment or consent", "Either the buyer pays in full, or the seller's bank sends a consent message by SWIFT allowing the documents to be released before payment.", ["buyer", "ibank", "sbank"]],
+        ["Documents are released", "On full payment or the consent message, the issuing bank releases the documents to the buyer. Without full payment, the amount falls due at the end of the usance period.", ["ibank", "buyer"]],
+        ["Goods are collected", "The buyer presents the documents at the port or warehouse and takes the goods.", ["buyer"]]
+      ] },
+    { name: "Usance LC with collection", actors: ["buyer", "bbank", "ibank", "sbank", "seller"],
+      about: "The same as a usance LC, except the documents are routed through the buyer's own bank, which hands them over on a collection basis.",
+      steps: [
+        ["LC is issued", "The issuing bank issues the letter of credit to the beneficiary's bank.", ["ibank", "sbank"]],
+        ["Seller is informed", "The beneficiary's bank tells the seller that the LC has arrived.", ["sbank", "seller"]],
+        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
+        ["Documents go to the seller's bank", "The seller hands the shipping documents to their bank.", ["seller", "sbank"]],
+        ["Documents are presented", "The beneficiary's bank sends the documents to the issuing bank by courier.", ["sbank", "ibank"]],
+        ["Documents are checked", "The issuing bank checks the documents and informs the buyer.", ["ibank", "buyer"]],
+        ["Buyer's bank is asked to handle collection", "The issuing bank asks the buyer's own bank to handle the documents on a collection basis and, if it agrees, couriers them there.", ["ibank", "bbank"]],
+        ["Buyer collects the documents", "The buyer collects the documents from their own bank.", ["bbank", "buyer"]],
+        ["Goods are collected", "The buyer presents the documents at the port or warehouse and takes the goods.", ["buyer"]]
+      ] },
+    { name: "Standby LC or bank guarantee", actors: ["buyer", "ibank", "sbank", "seller"],
+      about: "A standby LC or guarantee is a safety net, not the payment method. The bank pays only if the buyer fails to pay or perform.",
+      steps: [
+        ["Instrument is issued", "The issuing bank sends the standby LC or guarantee to the beneficiary's bank.", ["ibank", "sbank"]],
+        ["Seller is informed", "The beneficiary's bank tells the seller the instrument has been received.", ["sbank", "seller"]],
+        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
+        ["Documents go straight to the buyer", "The seller sends the shipping documents directly to the buyer, not through the banks.", ["seller", "buyer"]],
+        ["Goods are collected", "The buyer presents the documents and takes the goods, then pays the seller as agreed. The seller claims on the instrument only if that payment does not come.", ["buyer"]]
+      ] }
+  ];
+  var cur = 0, step = 0;
+  var tabs = $("tabs");
+  CYCLES.forEach(function (c, i) {
+    var t = el("button", "tab", c.name);
+    t.type = "button"; t.setAttribute("role", "tab");
+    t.addEventListener("click", function () { cur = i; step = 0; drawCycle(); });
+    tabs.appendChild(t);
+  });
+  function drawCycle() {
+    var c = CYCLES[cur], s = c.steps[step];
+    Array.prototype.forEach.call(tabs.children, function (t, i) { t.setAttribute("aria-selected", i === cur ? "true" : "false"); });
+    $("about").textContent = c.about;
+    var ac = $("actors"); ac.textContent = "";
+    c.actors.forEach(function (k) {
+      var parts = A[k].split("|");
+      var d = el("div", "actor" + (s[2].indexOf(k) > -1 ? " on" : ""), parts[0]);
+      d.appendChild(el("small", null, parts[1]));
+      ac.appendChild(d);
+    });
+    $("sN").textContent = "Step " + (step + 1) + " of " + c.steps.length;
+    $("sH").textContent = s[0];
+    $("sP").textContent = s[1];
+    $("prev").disabled = step === 0;
+    $("next").textContent = step === c.steps.length - 1 ? "Start again" : "Next step";
+    var dots = $("dots"); dots.textContent = "";
+    c.steps.forEach(function (_, i) {
+      var b = el("button", i === step ? "cur" : (i < step ? "done" : ""), String(i + 1));
+      b.type = "button"; b.setAttribute("aria-label", "Go to step " + (i + 1));
+      b.addEventListener("click", function () { step = i; drawCycle(); });
+      dots.appendChild(b);
+    });
+  }
+  $("prev").addEventListener("click", function () { if (step > 0) { step--; drawCycle(); } });
+  $("next").addEventListener("click", function () { step = step === CYCLES[cur].steps.length - 1 ? 0 : step + 1; drawCycle(); });
+  drawCycle();
+
+  /* ---------- Glossary ---------- */
+  var TERMS = [
+    ["Letter of credit (LC)", "Instruments", "A bank's written promise to pay the seller, provided the seller presents the documents listed in the LC. It moves the payment risk from the buyer to the buyer's bank."],
+    ["Sight LC", "Instruments", "A letter of credit that is paid as soon as correct documents are presented and checked."],
+    ["Usance LC", "Instruments", "A letter of credit that is paid after an agreed credit period, so the buyer receives the goods first and pays later."],
+    ["Usance period", "Payment terms", "The credit period on a usance LC, usually 30, 60 or 90 days and sometimes as long as 120."],
+    ["Standby letter of credit (SBLC)", "Instruments", "A bank's promise to pay the seller only if the buyer fails to pay. It sits in the background as security and is not the normal payment route."],
+    ["Bank guarantee (BG)", "Instruments", "A bank's promise to cover a loss up to a fixed amount and until a fixed expiry date if its customer does not do what a contract requires."],
+    ["Performance guarantee", "Instruments", "A bank guarantee that pays the beneficiary if the bank's customer fails to deliver or complete the work as agreed."],
+    ["Demand guarantee", "Instruments", "A guarantee that the bank must pay when the beneficiary makes a compliant written demand, without first proving the underlying dispute."],
+    ["Bid or tender bond", "Instruments", "A guarantee given with a tender, showing the bidder will sign the contract if it wins."],
+    ["Post-shipment finance", "Financing", "Credit given to an exporter after the goods are shipped and until the buyer pays."],
+    ["Export invoice finance (factoring)", "Financing", "A lender pays most of an export invoice soon after shipment and collects from the overseas buyer on the due date. Also called invoice discounting."],
+    ["Advance rate", "Financing", "The share of the invoice the lender pays upfront, commonly 80 to 90 percent. The rest follows when the buyer pays."],
+    ["Recourse", "Financing", "Whether the lender can recover the money from the exporter if the buyer does not pay. With recourse it can; without recourse the lender bears that loss."],
+    ["Collateral", "Financing", "An asset, such as property or a fixed deposit, pledged to a lender as security."],
+    ["Applicant", "Parties", "The party that asks its bank to issue an LC or guarantee, normally the buyer."],
+    ["Beneficiary", "Parties", "The party in whose favour an LC or guarantee is issued, normally the seller."],
+    ["Issuing bank", "Parties", "The buyer's bank, which issues the LC or guarantee and carries the obligation to pay."],
+    ["Advising bank", "Parties", "The bank, usually in the seller's country, that receives the LC, checks it is authentic and passes it to the seller."],
+    ["Confirming bank", "Parties", "A second bank that adds its own promise to pay on top of the issuing bank's, used when the seller does not want to rely on the issuing bank alone."],
+    ["Authorised Dealer (AD Category-I) bank", "Parties", "A bank licensed by the Reserve Bank of India to handle foreign exchange and trade transactions. Trade instruments used in India should come through such a bank."],
+    ["Proforma invoice", "Documents", "A seller's quotation in invoice form, issued before shipment. An LC is usually opened against it."],
+    ["Bill of lading", "Documents", "The shipping line's receipt for the goods and the document needed to collect them at the destination port."],
+    ["Collection basis", "Payment terms", "Banks pass documents from seller to buyer and collect payment, but give no promise to pay themselves."],
+    ["Partial shipment", "Payment terms", "Whether the seller may ship the order in more than one lot. The LC states if this is allowed."],
+    ["Trans-shipment", "Payment terms", "Moving the goods from one vessel or mode of transport to another on the way. The LC states if this is allowed."],
+    ["Transferable LC", "Instruments", "An LC that the first beneficiary, often a trader, can pass on in whole or part to the actual supplier."],
+    ["FOB, CFR, CIF, DDP", "Payment terms", "Standard delivery terms that fix who pays for freight, insurance and duty. Under FOB the buyer arranges freight; under CFR the seller pays freight; under CIF the seller pays freight and insurance; under DDP the seller delivers with duty paid."],
+    ["SWIFT", "SWIFT messages", "The secure messaging network banks use to send each other payment instructions and trade instruments."],
+    ["MT700", "SWIFT messages", "The SWIFT message an issuing bank sends to the advising bank to issue a letter of credit, setting out its terms."],
+    ["MT760", "SWIFT messages", "The SWIFT message used between banks to issue a guarantee or a standby letter of credit."],
+    ["MT900", "SWIFT messages", "Confirmation of debit: tells an account holder that an amount has been taken from its account."],
+    ["MT910", "SWIFT messages", "Confirmation of credit: tells an account holder that funds have been added to its account."],
+    ["MT202", "SWIFT messages", "A bank-to-bank transfer instruction, telling each bank in the chain the amount, currency and receiving bank."],
+    ["UCP 600", "Rules", "The International Chamber of Commerce rules that govern most letters of credit worldwide."],
+    ["URDG 758", "Rules", "The International Chamber of Commerce rules that govern demand guarantees."]
+  ];
+  var cats = ["All"].concat(TERMS.map(function (t) { return t[1]; }).filter(function (c, i, a) { return a.indexOf(c) === i; }));
+  var gCat = "All", gf = $("gf"), gl = $("gl"), gq = $("gq");
+  cats.forEach(function (c) {
+    var b = el("button", "chip", c); b.type = "button"; b.setAttribute("aria-pressed", c === gCat ? "true" : "false");
+    b.addEventListener("click", function () {
+      gCat = c;
+      Array.prototype.forEach.call(gf.children, function (x) { x.setAttribute("aria-pressed", x.textContent === c ? "true" : "false"); });
+      drawTerms();
+    });
+    gf.appendChild(b);
+  });
+  function drawTerms() {
+    var q = gq.value.trim().toLowerCase(), n = 0;
+    gl.textContent = "";
+    TERMS.slice().sort(function (a, b) { return a[0].localeCompare(b[0]); }).forEach(function (t) {
+      if (gCat !== "All" && t[1] !== gCat) return;
+      if (q && (t[0] + " " + t[2]).toLowerCase().indexOf(q) < 0) return;
+      var d = el("div", "term");
+      d.appendChild(el("div", "tag", t[1]));
+      d.appendChild(el("h3", null, t[0]));
+      d.appendChild(el("p", null, t[2]));
+      gl.appendChild(d); n++;
+    });
+    $("ge").hidden = n > 0;
+  }
+  gq.addEventListener("input", drawTerms);
+  drawTerms();
+
+  /* ---------- Red flags ---------- */
+  var FLAGS = [
+    ["Guarantees or standby LCs from banks nobody has heard of", "Instruments from unrated or offshore issuers are routinely refused by Indian banks and by banks in major trading countries. You pay the fee and the beneficiary's bank will not accept the paper."],
+    ["\"Leased\" or \"monetised\" bank instruments", "Offers to rent a guarantee or standby LC, or to turn one into cash, are a long-running pattern of advance-fee fraud. Genuine banks issue against a customer's own sanctioned limit."],
+    ["Proof of funds or blocked funds for hire", "A letter showing money that is not yours proves nothing and can amount to misrepresentation to whoever relies on it."],
+    ["Safe keeping receipts (SKRs)", "A receipt saying an asset is held somewhere is not a payment promise and cannot be used as security in ordinary trade."],
+    ["One-way or two-way MT103, \"MT103/202\", KTT, server-to-server transfers", "These labels are not real banking products. An MT103 is simply a payment message; nobody can sell one as an investment or a guarantee."],
+    ["Historical bonds, treasury notes and similar \"assets\" offered as security", "Old or exotic bonds, promissory notes and international bills of exchange are common props in financing fraud and are not accepted by trade finance desks."],
+    ["Guarantees that need the issuer's consent to claim", "If the wording says the issuer must first agree before the beneficiary can demand payment, the instrument gives the beneficiary no real protection."],
+    ["Full fee upfront, non-refundable even if the bank rejects it", "If the contract says you owe the fee whether or not the beneficiary's bank accepts the instrument, the risk is entirely yours."]
+  ];
+  var fw = $("flags");
+  FLAGS.forEach(function (f, i) {
+    var d = document.createElement("details"); if (i === 0) d.open = true;
+    d.appendChild(el("summary", null, f[0]));
+    d.appendChild(el("p", null, f[1]));
+    fw.appendChild(d);
+  });
+})();
+</script>
 </body>
 </html>
