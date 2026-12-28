@@ -105,8 +105,7 @@
       { t: "Invoice goes to the lender", d: "The exporter uploads the invoice and shipping documents to the lender.", lanes: ["L_doc"], to: "lender", nodes: ["exporter", "lender"], tok: ["\u2261", "#ffffff"], recv: 0, day: "Day 1" },
       { t: "Lender pays the advance", d: "The lender pays 80% of the invoice, Rs 40,00,000, straight into the exporter's bank account.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4000000, day: "Day 2" },
       { t: "Buyer pays on the due date", d: "The overseas buyer pays the full Rs 50,00,000 to the lender.", lanes: ["L_pay"], to: "lender", nodes: ["buyer", "lender"], tok: ["Rs", "#e6b866"], recv: 4000000, day: "Day 90" },
-      { t: "Lender releases the balance", d: "The lender keeps its fee of about Rs 1,44,000 and pays the remaining Rs 8,56,000 to the exporter.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4856000, day: "Day 91" },
-      { t: "Lender pays Sealane's commission", d: "Our fee comes out of the lender's own earnings. The exporter pays Sealane Global nothing.", lanes: ["L_fee"], to: "sealane", nodes: ["lender", "sealane"], tok: ["Rs", "#e6b866"], recv: 4856000, day: "Later" }
+      { t: "Lender releases the balance", d: "The lender keeps its fee of about Rs 1,44,000 and pays the remaining Rs 8,56,000 to the exporter.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4856000, day: "Day 91" }
     ];
     var token = $("token"), tkBg = $("tk_bg"), tkTx = $("tk_tx"), tr1 = $("trail1"), tr2 = $("trail2"), ring = $("ring");
     var cur = -1, playing = !reduce, raf = 0, timer = 0, got = 0, visible = false, started = false;
