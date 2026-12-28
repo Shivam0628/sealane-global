@@ -3,1000 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sealane Global | Ship today. Get paid in days.</title>
-<meta name="description" content="Sealane Global introduces Indian exporters to regulated lenders who pay most of an export invoice soon after shipment, without property as security.">
+<title>Get paid for your exports in days | Sealane Global</title>
+<meta name="description" content="Sealane Global introduces Indian exporters to regulated lenders who pay most of an export invoice soon after shipment.">
 <!-- Temporary preview site: keep out of search engines until the name and domain are confirmed. -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071c22'/%3E%3Cpath d='M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0' fill='none' stroke='%23f0b23e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1a2b'/%3E%3Cpath d='M10 28c8-8 14-8 22 0s14 8 22 0M10 42c8-8 14-8 22 0s14 8 22 0' fill='none' stroke='%23e6b866' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <script>document.documentElement.className = "js";</script>
-<style>
-  :root {
-    --deep: #04151a;
-    --navy: #082229;
-    --navy-2: #11444f;
-    --teal: #37c2b4;
-    --ink: #12222a;
-    --muted: #5a6a72;
-    --line: #dde5e8;
-    --paper: #ffffff;
-    --wash: #f3f7f8;
-    --gold: #f0b23e;
-    --good: #1f7a4d; --good-bg: #e6f4ec;
-    --warn: #8a5a00; --warn-bg: #fdf3da;
-    --bad: #a3322a;  --bad-bg: #fbe9e7;
-    --max: 1140px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    color: var(--ink); background: var(--paper); line-height: 1.6; font-size: 17px;
-    -webkit-font-smoothing: antialiased;
-  }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
-  a { color: var(--navy-2); }
-  button, input, select { font: inherit; }
-  :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-
-  /* ---------- Nav ---------- */
-  header.bar { position: fixed; inset: 0 0 auto 0; z-index: 30; color: #fff; transition: background 0.3s ease, box-shadow 0.3s ease; }
-  header.bar.solid { background: rgba(4, 21, 26, 0.92); backdrop-filter: blur(8px); box-shadow: 0 1px 0 rgba(255,255,255,0.08); }
-  header.bar .wrap { display: flex; align-items: center; gap: 36px; padding-top: 18px; padding-bottom: 18px; }
-  .brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 600; font-size: 19px; letter-spacing: 0.01em; }
-  .brand svg { width: 28px; height: 28px; flex: none; }
-  nav { display: flex; gap: 26px; flex: 1; }
-  nav a { color: rgba(255,255,255,0.78); text-decoration: none; font-size: 15px; }
-  nav a:hover { color: #fff; }
-  .pill { background: #fff; color: var(--deep); text-decoration: none; font-weight: 600; font-size: 15px; padding: 10px 18px; border-radius: 8px; border: 0; cursor: pointer; display: inline-block; transition: transform 0.15s ease, box-shadow 0.15s ease; }
-  .pill:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
-  .pill.dark { background: var(--navy); color: #fff; }
-
-  /* ---------- Hero ---------- */
-  .hero { position: relative; min-height: min(100vh, 880px); min-height: max(640px, min(100vh, 880px)); background: var(--deep); color: #fff; overflow: hidden; display: flex; }
-  .ocean { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4,21,26,0.94) 0%, rgba(4,21,26,0.72) 38%, rgba(4,21,26,0.08) 70%, rgba(4,21,26,0) 100%); pointer-events: none; }
-  .hero .wrap { position: relative; z-index: 2; width: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: 150px; padding-bottom: 56px; }
-  .tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.14); color: rgba(255,255,255,0.88); font-size: 14px; padding: 7px 14px; border-radius: 999px; }
-  .tag i { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 0 rgba(55,194,180,0.7); animation: ping 2.2s infinite; }
-  @keyframes ping { 70% { box-shadow: 0 0 0 9px rgba(55,194,180,0); } 100% { box-shadow: 0 0 0 0 rgba(55,194,180,0); } }
-  .hero h1 { font-size: clamp(40px, 6.2vw, 76px); line-height: 1.06; font-weight: 300; letter-spacing: -0.025em; margin: 22px 0 30px; }
-  .hero h1 b { font-weight: 600; }
-  .cta { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-  .cta small { color: rgba(255,255,255,0.72); font-size: 14.5px; max-width: 26ch; line-height: 1.35; }
-  .hero p.foot { color: rgba(255,255,255,0.78); max-width: 46ch; margin: 56px 0 0; font-size: 16px; }
-
-  .ship { transform: translate(1140px, 420px) rotate(-38deg) scale(1.08); }
-  .sail { animation: sail 9s ease-in-out infinite alternate; }
-  @keyframes sail { from { transform: translate(0, 10px); } to { transform: translate(0, -14px); } }
-  .foam { animation: foam 3.2s ease-in-out infinite alternate; }
-  @keyframes foam { from { opacity: 0.16; } to { opacity: 0.42; } }
-  .swell { animation: swell 26s linear infinite; }
-  @keyframes swell { from { transform: translate(0, 0); } to { transform: translate(-220px, 120px); } }
-  .glint { animation: glint 7s ease-in-out infinite alternate; }
-  @keyframes glint { from { opacity: 0.25; } to { opacity: 0.6; } }
-
-  /* hero entrance */
-  .js .enter { opacity: 0; transform: translateY(22px); animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
-  .js .enter.d1 { animation-delay: 0.15s; } .js .enter.d2 { animation-delay: 0.3s; } .js .enter.d3 { animation-delay: 0.45s; } .js .enter.d4 { animation-delay: 0.7s; }
-  @keyframes enter { to { opacity: 1; transform: none; } }
-
-  /* ---------- Marquee ---------- */
-  .marquee { background: var(--deep); color: rgba(255,255,255,0.62); border-top: 1px solid rgba(255,255,255,0.08); overflow: hidden; padding: 16px 0; font-size: 14.5px; white-space: nowrap; }
-  .marquee .lab { color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; margin-right: 28px; }
-  .track { display: inline-flex; gap: 40px; animation: slide 48s linear infinite; padding-left: 40px; }
-  .track span::before { content: "\2022"; color: var(--teal); margin-right: 40px; }
-  @keyframes slide { to { transform: translateX(-50%); } }
-
-  /* ---------- Sections ---------- */
-  section { padding: 84px 0; scroll-margin-top: 64px; }
-  section.alt { background: var(--wash); }
-  section.dark { background: var(--deep); color: #fff; }
-  .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 12.5px; color: var(--navy-2); font-weight: 600; margin: 0 0 10px; }
-  .dark .eyebrow { color: var(--teal); }
-  h2.t { font-size: clamp(28px, 3.6vw, 42px); line-height: 1.15; font-weight: 400; letter-spacing: -0.02em; margin: 0 0 12px; color: var(--navy); }
-  h2.t b { font-weight: 600; }
-  .dark h2.t { color: #fff; }
-  p.sub { color: var(--muted); margin: 0 0 36px; max-width: 62ch; }
-  .dark p.sub { color: rgba(255,255,255,0.7); }
-
-  .js .rv { opacity: 0; transform: translateY(26px); transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
-  .js .rv.in { opacity: 1; transform: none; }
-  .js .rv.s1 { transition-delay: 0.1s; } .js .rv.s2 { transition-delay: 0.2s; } .js .rv.s3 { transition-delay: 0.3s; }
-
-  /* ---------- Money flow ---------- */
-  .flow { display: grid; grid-template-columns: 1.45fr 0.9fr; gap: 36px; align-items: start; }
-  .board { background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 14px; }
-  .board svg { width: 100%; height: auto; display: block; }
-  .lane { fill: none; stroke: rgba(255,255,255,0.16); stroke-width: 2; stroke-dasharray: 5 7; }
-  .lane.on { stroke: var(--gold); stroke-width: 2.5; stroke-dasharray: none; filter: drop-shadow(0 0 6px rgba(240,178,62,0.6)); }
-  .lane.goods.on, .lane.intro.on { stroke: var(--teal); filter: drop-shadow(0 0 6px rgba(55,194,180,0.6)); }
-  .node rect { fill: #0b2b33; stroke: rgba(255,255,255,0.18); stroke-width: 1.5; transition: all 0.3s ease; }
-  .node.on rect { stroke: var(--gold); fill: #123b45; filter: drop-shadow(0 0 14px rgba(240,178,62,0.35)); }
-  .node text { fill: #fff; font-size: 29px; font-weight: 600; text-anchor: middle; }
-  .node text.s { fill: rgba(255,255,255,0.6); font-size: 20px; font-weight: 400; }
-  .node .ic { fill: none; stroke: var(--teal); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-  .lanelabel { fill: rgba(255,255,255,0.5); font-size: 19px; text-anchor: middle; }
-  #token { opacity: 0; transition: opacity 0.25s ease; }
-  #token.show { opacity: 1; }
-  .meters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
-  .mtr { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 12px 16px; }
-  .mtr span { display: block; font-size: 12.5px; color: rgba(255,255,255,0.55); text-transform: uppercase; letter-spacing: 0.08em; }
-  .mtr strong { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; color: #fff; }
-  .mtr strong.g { color: var(--gold); }
-  ol.fsteps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-  ol.fsteps li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid transparent; cursor: pointer; color: rgba(255,255,255,0.55); transition: all 0.3s ease; }
-  ol.fsteps li:hover { background: rgba(255,255,255,0.04); }
-  ol.fsteps li .num { width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25); display: grid; place-items: center; font-size: 13px; }
-  ol.fsteps li strong { display: block; color: rgba(255,255,255,0.8); font-weight: 600; }
-  ol.fsteps li span.d { display: block; font-size: 14.5px; max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.4s ease, opacity 0.4s ease; }
-  ol.fsteps li.on { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.14); color: rgba(255,255,255,0.8); }
-  ol.fsteps li.on .num { background: var(--gold); border-color: var(--gold); color: #1d1400; font-weight: 700; }
-  ol.fsteps li.on strong { color: #fff; }
-  ol.fsteps li.on span.d { max-height: 120px; opacity: 1; margin-top: 2px; }
-  ol.fsteps li.done .num { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
-  .fctrl { display: flex; gap: 10px; margin-top: 16px; }
-  .fctrl button { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; padding: 8px 16px; cursor: pointer; }
-  .fctrl button:hover { background: rgba(255,255,255,0.08); }
-  .fnote { font-size: 13px; color: rgba(255,255,255,0.5); margin: 14px 0 0; }
-
-  /* ---------- Fact tiles ---------- */
-  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
-  .fact { border: 1px solid var(--line); border-radius: 16px; padding: 26px; background: var(--paper); transition: transform 0.25s ease, box-shadow 0.25s ease; }
-  .fact:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(8,34,41,0.1); }
-  .fact .big { font-size: 40px; font-weight: 300; letter-spacing: -0.02em; color: var(--navy); line-height: 1.1; }
-  .fact h3 { margin: 10px 0 6px; font-size: 18px; color: var(--navy); }
-  .fact p { margin: 0; color: var(--muted); font-size: 15.5px; }
-
-  /* ---------- Calculator ---------- */
-  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-  .split ul.ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-  .split ul.ticks li::before { content: "\2713"; color: var(--good); font-weight: 700; margin-right: 10px; }
-  .calc { background: #fff; color: var(--ink); border-radius: 18px; padding: 28px; border: 1px solid var(--line); box-shadow: 0 24px 50px rgba(8,34,41,0.1); }
-  .calc h3 { margin: 0 0 4px; font-size: 21px; color: var(--navy); }
-  .calc p.hint { margin: 0 0 16px; color: var(--muted); font-size: 14.5px; }
-  .field { margin-bottom: 14px; }
-  .field label { display: flex; justify-content: space-between; font-size: 14.5px; color: var(--muted); margin-bottom: 4px; }
-  .field label output { color: var(--navy); font-weight: 700; }
-  input[type=range] { width: 100%; accent-color: var(--navy-2); }
-  .money { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-  .money span { padding: 9px 12px; background: var(--wash); color: var(--muted); border-right: 1px solid var(--line); }
-  .money input { border: 0; padding: 9px 12px; width: 100%; font-weight: 700; color: var(--navy); min-width: 0; }
-  .money input:focus { outline: none; }
-  .money:focus-within { outline: 3px solid var(--gold); outline-offset: 2px; }
-  .result { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 14px; display: grid; gap: 8px; }
-  .result div { display: flex; justify-content: space-between; gap: 12px; font-size: 15.5px; }
-  .result div span:first-child { color: var(--muted); }
-  .result div strong { font-variant-numeric: tabular-nums; }
-  .result .big { font-size: 18px; padding-top: 8px; border-top: 1px dashed var(--line); }
-  .result .big strong { color: var(--good); }
-  .bar2 { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--line); margin: 4px 0 2px; }
-  .bar2 i { display: block; height: 100%; transition: width 0.25s ease; }
-  .bar2 .a { background: var(--navy-2); } .bar2 .b { background: #6fb3ad; } .bar2 .c { background: var(--gold); }
-  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
-  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
-  .result .bar2 { justify-content: flex-start; gap: 0; }
-  .result .legend { justify-content: flex-start; gap: 14px; font-size: 13px; }
-  .small { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
-
-  /* ---------- Checker ---------- */
-  .quiz { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: start; }
-  .q { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
-  .q p { margin: 0 0 10px; font-weight: 600; color: var(--navy); }
-  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
-  .chip { border: 1px solid var(--line); background: var(--paper); color: var(--ink); padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 15px; transition: all 0.15s ease; }
-  .chip:hover { border-color: var(--navy-2); }
-  .chip[aria-pressed=true] { background: var(--navy); color: #fff; border-color: var(--navy); }
-  .verdict { position: sticky; top: 90px; border-radius: 14px; padding: 22px; border: 1px solid var(--line); background: var(--paper); transition: background 0.3s ease, border-color 0.3s ease; }
-  .verdict h3 { margin: 0 0 8px; font-size: 20px; }
-  .verdict p { margin: 0 0 10px; }
-  .verdict ul { margin: 0 0 10px; padding-left: 20px; }
-  .verdict.good { background: var(--good-bg); border-color: #b7dcc6; } .verdict.good h3 { color: var(--good); }
-  .verdict.maybe { background: var(--warn-bg); border-color: #efd699; } .verdict.maybe h3 { color: var(--warn); }
-  .verdict.no { background: var(--bad-bg); border-color: #efc2bd; } .verdict.no h3 { color: var(--bad); }
-  .meter { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin-bottom: 14px; }
-  .meter i { display: block; height: 100%; width: 0; background: var(--navy-2); transition: width 0.25s ease; }
-  .btn { display: inline-block; background: var(--navy); color: #fff; font-weight: 600; text-decoration: none; padding: 11px 20px; border-radius: 8px; border: 0; cursor: pointer; }
-
-  /* ---------- Cycle explorer ---------- */
-  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
-  .tab { border: 1px solid var(--line); background: var(--paper); padding: 9px 16px; border-radius: 8px; cursor: pointer; color: var(--ink); transition: all 0.15s ease; }
-  .tab[aria-selected=true] { background: var(--navy); color: #fff; border-color: var(--navy); }
-  .stage { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
-  .stage > p.about { margin: 0 0 18px; color: var(--muted); }
-  .actors { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 18px; }
-  .actor { border: 2px solid var(--line); border-radius: 10px; padding: 12px 10px; text-align: center; color: var(--muted); background: var(--wash); transition: all 0.25s ease; font-size: 15px; }
-  .actor small { display: block; font-size: 12.5px; }
-  .actor.on { border-color: var(--gold); background: #fff8e6; color: var(--navy); font-weight: 700; transform: translateY(-3px); box-shadow: 0 8px 18px rgba(240,178,62,0.28); }
-  .stepbox { border-left: 4px solid var(--gold); padding: 6px 0 6px 16px; min-height: 96px; }
-  .stepbox .n { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
-  .stepbox h3 { margin: 2px 0 6px; color: var(--navy); font-size: 20px; }
-  .stepbox p { margin: 0; }
-  .ctrl { display: flex; align-items: center; gap: 12px; margin-top: 18px; flex-wrap: wrap; }
-  .ctrl button { border: 1px solid var(--navy); background: var(--paper); color: var(--navy); padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; }
-  .ctrl button.primary { background: var(--navy); color: #fff; }
-  .ctrl button:disabled { opacity: 0.4; cursor: default; }
-  .dots { display: flex; gap: 6px; flex-wrap: wrap; }
-  .dots button { width: 30px; height: 30px; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); color: var(--muted); font-size: 13px; }
-  .dots button.cur { background: var(--gold); border-color: var(--gold); color: #1d1400; font-weight: 700; }
-  .dots button.done { background: var(--navy-2); border-color: var(--navy-2); color: #fff; }
-
-  /* ---------- Glossary ---------- */
-  .search { width: 100%; max-width: 460px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 8px; }
-  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
-  .gl { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-  .term { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
-  .term:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(8,34,41,0.08); }
-  .term h3 { margin: 0 0 2px; font-size: 17.5px; color: var(--navy); }
-  .term .tag { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: none; border: 0; padding: 0; display: block; }
-  .term p { margin: 6px 0 0; font-size: 15.5px; }
-  .empty { color: var(--muted); }
-
-  /* ---------- Safety ---------- */
-  details { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 0 18px; margin-bottom: 10px; }
-  details[open] { border-color: #efc2bd; }
-  summary { cursor: pointer; padding: 14px 0; font-weight: 600; color: var(--navy); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 22px; line-height: 1; }
-  details[open] summary::after { content: "\2212"; }
-  details p { margin: 0 0 14px; }
-  .cols { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: start; }
-  .panel { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
-  .panel h3 { margin: 0 0 10px; color: var(--navy); font-size: 19px; }
-  .panel ol, .panel ul { margin: 0; padding-left: 20px; }
-  .panel li { margin-bottom: 8px; }
-
-  /* ---------- Contact / footer ---------- */
-  .contact { background: var(--deep); color: #fff; position: relative; overflow: hidden; }
-  .contact::before { content: ""; position: absolute; right: -180px; top: -180px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(55,194,180,0.22), rgba(55,194,180,0) 65%); }
-  .contact .wrap { position: relative; }
-  .contact p { color: rgba(255,255,255,0.75); max-width: 60ch; }
-  .contact .box { margin-top: 22px; border: 1px solid rgba(255,255,255,0.2); border-radius: 14px; padding: 20px 24px; max-width: 520px; background: rgba(255,255,255,0.04); }
-  .contact .box strong { color: var(--gold); }
-  footer { background: #020d10; color: rgba(255,255,255,0.5); font-size: 14px; padding: 28px 0; }
-  footer p { margin: 0 0 6px; max-width: 95ch; }
-
-  @media (max-width: 900px) {
-    nav { display: none; }
-    header.bar .wrap { justify-content: space-between; }
-    .flow, .split, .quiz, .cols { grid-template-columns: 1fr; }
-    .verdict { position: static; }
-    section { padding: 60px 0; }
-    .hero::after { background: linear-gradient(180deg, rgba(4,21,26,0.9) 0%, rgba(4,21,26,0.72) 55%, rgba(4,21,26,0.15) 100%); }
-    .ship { transform: translate(960px, 610px) rotate(-38deg) scale(0.6); }
-    .hero .wrap { padding-top: 120px; }
-    .node text { font-size: 32px; } .node text.s { font-size: 23px; } .lanelabel { font-size: 23px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-    .js .enter, .js .rv { opacity: 1; transform: none; }
-  }
-</style>
 </head>
 <body>
-
 <header class="bar" id="bar">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Sealane Global home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26c8-9 16-9 24 0s16 9 24 0M8 42c8-9 16-9 24 0s16 9 24 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
-      <span>Sealane Global</span>
-    </a>
-    <nav aria-label="Sections">
-      <a href="#flow">How it works</a>
-      <a href="#calculator">Calculator</a>
-      <a href="#check">Do I qualify?</a>
-      <a href="#cycles">Trade payments</a>
-      <a href="#glossary">Glossary</a>
-    </nav>
-    <a class="pill" href="#contact">Talk to us</a>
+    <a class="brand" href="index.html" aria-label="Sealane Global home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26c8-9 16-9 24 0s16 9 24 0M8 42c8-9 16-9 24 0s16 9 24 0" fill="none" stroke="#e6b866" stroke-width="6" stroke-linecap="round"/></svg><span>Sealane <em>Global</em></span></a>
+    <nav class="main" id="nav" aria-label="Main"><a href="how-it-works.html">How it works</a><a href="check-your-fit.html">Check your fit</a><a href="learn.html">Learn</a><a href="stay-safe.html">Stay safe</a><a href="about.html">About</a></nav>
+    <a class="btn sm cta" href="about.html#contact">Talk to us</a>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
   </div>
 </header>
-
-<main id="top">
-
+<main>
 <div class="hero">
-  <svg class="ocean" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <defs>
-      <radialGradient id="sea" cx="72%" cy="42%" r="85%">
-        <stop offset="0" stop-color="#145560"/><stop offset="0.45" stop-color="#0a3038"/><stop offset="1" stop-color="#04151a"/>
-      </radialGradient>
-      <filter id="water" x="0" y="0" width="100%" height="100%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.006 0.035" numOctaves="3" seed="7"/>
-        <feColorMatrix values="0 0 0 0 0.75  0 0 0 0 0.95  0 0 0 0 0.95  0 0 0 2.2 -1.25"/>
-      </filter>
-      <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
-      <filter id="soft2"><feGaussianBlur stdDeviation="2.2"/></filter>
-      <linearGradient id="wake" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#e9fbfb" stop-opacity="0.75"/><stop offset="0.35" stop-color="#bfeeee" stop-opacity="0.28"/><stop offset="1" stop-color="#bfeeee" stop-opacity="0"/>
-      </linearGradient>
-      <linearGradient id="hull" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0" stop-color="#7d1f1a"/><stop offset="0.5" stop-color="#c2382d"/><stop offset="1" stop-color="#8f241d"/>
-      </linearGradient>
-    </defs>
-    <rect width="1600" height="900" fill="url(#sea)"/>
-    <g class="swell"><rect x="-300" y="-300" width="2300" height="1500" filter="url(#water)" opacity="0.22"/></g>
-    <g class="glint"><rect x="-300" y="-300" width="2300" height="1500" filter="url(#water)" opacity="0.18" transform="rotate(-24 800 450) scale(1.6)"/></g>
-
-    <g class="ship"><g class="sail">
-      <!-- wake -->
-      <path d="M-58 270 L-250 1250 L250 1250 L58 270 Z" fill="url(#wake)" filter="url(#soft)"/>
-      <path d="M-34 285 C-10 520 -70 760 -40 1250 L60 1250 C20 800 30 520 34 285 Z" fill="#effefe" opacity="0.32" filter="url(#soft)"/>
-      <path class="foam" d="M-62 240 L-260 1200" stroke="#eaffff" stroke-width="9" stroke-linecap="round" opacity="0.3" filter="url(#soft)"/>
-      <path class="foam" d="M62 240 L260 1200" stroke="#eaffff" stroke-width="9" stroke-linecap="round" opacity="0.3" filter="url(#soft)"/>
-      <path d="M-58 -170 C-80 -60 -120 120 -170 420" stroke="#eaffff" stroke-width="6" fill="none" opacity="0.14" filter="url(#soft)"/>
-      <path d="M58 -170 C80 -60 120 120 170 420" stroke="#eaffff" stroke-width="6" fill="none" opacity="0.14" filter="url(#soft)"/>
-      <!-- shadow + hull -->
-      <path d="M14 -280 C56 -240 80 -190 80 -140 L80 280 Q80 300 60 300 L-30 300 Q-48 300 -48 280 L-48 -140 C-48 -190 -24 -240 14 -280 Z" fill="#000" opacity="0.35" filter="url(#soft)"/>
-      <path d="M0 -292 C42 -250 64 -200 64 -150 L64 268 Q64 288 46 288 L-46 288 Q-64 288 -64 268 L-64 -150 C-64 -200 -42 -250 0 -292 Z" fill="url(#hull)"/>
-      <path d="M0 -276 C34 -240 54 -196 54 -150 L54 264 Q54 278 42 278 L-42 278 Q-54 278 -54 264 L-54 -150 C-54 -196 -34 -240 0 -276 Z" fill="#5c1814"/>
-      <g id="boxes"></g>
-      <!-- bridge -->
-      <rect x="-50" y="196" width="100" height="46" rx="3" fill="#eef3f4"/>
-      <rect x="-50" y="196" width="100" height="10" fill="#c9d3d6"/>
-      <rect x="-14" y="246" width="28" height="22" rx="2" fill="#d9532f"/>
-      <rect x="-40" y="212" width="80" height="6" fill="#16343b"/>
-    </g></g>
-  </svg>
-
+  <div class="bg"></div>
   <div class="wrap">
     <div>
-      <span class="tag enter"><i></i>Export invoice finance for Indian exporters</span>
-      <h1 class="enter d1">Ship today.<br>Get paid in <b>days.</b></h1>
-      <div class="cta enter d2">
-        <a class="pill" href="#check">Check if you qualify</a>
-        <small>No fee to exporters. The lender pays you directly.</small>
+      <p class="eyebrow fadeup">Export invoice finance, arranged</p>
+      <h1><span class="line"><span>Your goods have shipped.</span></span><span class="line"><span>Your money should <i>not wait.</i></span></span></h1>
+      <p class="lead fadeup d1">Sealane Global introduces Indian exporters to regulated lenders who pay most of an export invoice within days of shipment, without property as security.</p>
+      <div class="acts fadeup d2">
+        <a class="btn" href="check-your-fit.html">Check your fit <span class="arr">&rarr;</span></a>
+        <a class="btn ghost" href="how-it-works.html">See how it works</a>
       </div>
+      <ul class="assure fadeup d3"><li>No fee to exporters</li><li>Lender pays you directly</li><li>No upfront charges</li></ul>
     </div>
-    <p class="foot enter d4">We introduce exporters to regulated lenders who pay most of an invoice soon after shipment, so cash is not stuck for 60 to 120 days while the buyer's payment is on its way.</p>
+
+    <div class="stack fadeup d4" id="stack" aria-label="Example of one financed invoice">
+      <div class="float b"><span class="ic">&#10003;</span><span><b>No property pledged</b>Based on your buyer</span></div>
+      <div class="deal" id="deal">
+        <div class="top"><span>Example invoice</span><span class="status" id="dealStatus">Goods shipped</span></div>
+        <div class="row"><span>Invoice value</span><strong>Rs 50,00,000</strong></div>
+        <div class="row"><span>Received by exporter</span><span id="dealDay">Day 0 of 90</span></div>
+        <div class="got" id="dealGot" aria-live="off">Rs 0</div>
+        <div class="prog"><i id="dealBar"></i></div>
+        <ol><li>Shipped<b>Day 0</b></li><li>Advance<b>Day 2</b></li><li>Buyer pays<b>Day 90</b></li><li>Balance<b>Day 91</b></li></ol>
+      </div>
+      <div class="float a"><span class="ic">Rs</span><span><b>Rs 0 to Sealane Global</b>The lender pays our fee</span></div>
+    </div>
   </div>
 </div>
 
-<div class="marquee" aria-label="Sectors this service is built for">
-  <div class="track" id="track"></div>
-</div>
+<div class="marquee" aria-label="Sectors this service is built for"><div class="track" id="track"></div></div>
 
-<section class="dark" id="flow">
-  <div class="wrap">
-    <p class="eyebrow rv">How the money moves</p>
-    <h2 class="t rv">From shipment to cash, <b>step by step.</b></h2>
-    <p class="sub rv">Watch one Rs 50 lakh invoice on 90-day terms. The lender funds the exporter; Sealane Global makes the introduction and never touches the money.</p>
-    <div class="flow">
-      <div class="rv s1">
-        <div class="board">
-          <svg viewBox="0 0 1000 640" role="img" aria-label="Animated diagram of money moving between exporter, lender and overseas buyer">
-            <path class="lane goods" id="L_goods" d="M290 170 Q500 20 710 170"/>
-            <path class="lane intro" id="L_intro1" d="M110 290 L190 474"/>
-            <path class="lane intro" id="L_intro2" d="M390 520 L500 520"/>
-            <path class="lane" id="L_doc" d="M290 262 Q400 330 520 470"/>
-            <path class="lane" id="L_adv" d="M520 470 Q400 330 290 262"/>
-            <path class="lane" id="L_pay" d="M860 290 Q870 470 770 530"/>
-            <path class="lane" id="L_fee" d="M500 562 L390 562"/>
-            <text class="lanelabel" x="500" y="66">goods and invoice</text>
-            <text class="lanelabel" x="836" y="404" text-anchor="end">buyer's payment</text>
-            <text class="lanelabel" x="424" y="330" transform="rotate(44 424 330)">invoice and funding</text>
-            <g class="node" id="N_exporter"><rect x="20" y="150" width="270" height="140" rx="22"/>
-              <g transform="translate(155.0 192) scale(1.5)"><path class="ic" d="M-22 -10h44v24h-44zM-14 -10v-8h28v8M-22 2h44"/></g>
-              <text x="155.0" y="248">Exporter</text><text class="s" x="155.0" y="274">India</text></g>
-            <g class="node" id="N_buyer"><rect x="710" y="150" width="270" height="140" rx="22"/>
-              <g transform="translate(845.0 192) scale(1.5)"><path class="ic" d="M-18 14v-28l18-8 18 8v28zM-6 14v-12h12v12M-9 -8h4M5 -8h4"/></g>
-              <text x="845.0" y="248">Overseas buyer</text><text class="s" x="845.0" y="274">pays in 90 days</text></g>
-            <g class="node" id="N_lender"><rect x="500" y="470" width="270" height="140" rx="22"/>
-              <g transform="translate(635.0 512) scale(1.5)"><path class="ic" d="M-22 14h44M-18 14v-16M-6 14v-16M6 14v-16M18 14v-16M-24 -2l24-12 24 12z"/></g>
-              <text x="635.0" y="568">Lender</text><text class="s" x="635.0" y="594">regulated</text></g>
-            <g class="node" id="N_sealane"><rect x="120" y="474" width="270" height="132" rx="22"/>
-              <g transform="translate(255.0 516) scale(1.5)"><path class="ic" d="M-18 -6c6-7 12-7 18 0s12 7 18 0M-18 6c6-7 12-7 18 0s12 7 18 0"/></g>
-              <text x="255.0" y="572">Sealane Global</text><text class="s" x="255.0" y="598">introducer</text></g>
-            <g id="token">
-              <circle r="25" fill="#f0b23e" id="tk_bg"/>
-              <text id="tk_tx" text-anchor="middle" y="7" font-size="20" font-weight="700" fill="#1d1400">Rs</text>
-            </g>
-          </svg>
-        </div>
-        <div class="meters">
-          <div class="mtr"><span>Exporter has received</span><strong class="g" id="mRecv">Rs 0</strong></div>
-          <div class="mtr"><span>Timeline</span><strong id="mDay">Day 0</strong></div>
-        </div>
-      </div>
-      <div class="rv s2">
-        <ol class="fsteps" id="fsteps"></ol>
-        <div class="fctrl">
-          <button type="button" id="fPlay">Pause</button>
-          <button type="button" id="fReplay">Replay</button>
-        </div>
-        <p class="fnote">Illustration with example figures: 80% advance and a fee of about 1.2% a month. The lender sets the real terms.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
+<section class="white">
   <div class="wrap">
     <p class="eyebrow rv">Why exporters use it</p>
-    <h2 class="t rv">Cash for the next order, <b>without the wait.</b></h2>
+    <h2 class="t rv">Cash for the next order, <i>without the wait.</i></h2>
     <p class="sub rv">Typical terms from export finance lenders. Yours are set by the lender after it checks you and your buyers.</p>
-    <div class="facts">
-      <div class="fact rv"><div class="big">80&ndash;90%</div><h3>Paid on shipment</h3><p>Most of the invoice value arrives within days of shipping. The balance follows when your buyer pays.</p></div>
-      <div class="fact rv s1"><div class="big">No property</div><h3>As security</h3><p>The lender relies on your overseas buyer and your shipment, not on your land or building.</p></div>
-      <div class="fact rv s2"><div class="big">Rs 0</div><h3>Charged by us</h3><p>The lender pays our fee when your facility is used. We never ask exporters for money.</p></div>
-      <div class="fact rv s3"><div class="big">Direct</div><h3>Lender to you</h3><p>Funds go from the lender's account to yours. Nothing passes through Sealane Global.</p></div>
+    <div class="cards" data-stagger>
+      <div class="vcard rv"><div class="num"><span data-count="80" data-suffix="%">80%</span></div><h3>Paid on shipment</h3><p>Lenders commonly advance 80 to 90 percent of the invoice within days. The balance follows when your buyer pays.</p></div>
+      <div class="vcard rv"><div class="num"><span data-count="2" data-prefix="Day ">Day 2</span></div><h3>Not day 90</h3><p>Money arrives soon after you upload the invoice, in place of a 60 to 120 day wait.</p></div>
+      <div class="vcard rv"><div class="num">Rs <span data-count="0">0</span></div><h3>Charged by us</h3><p>The lender pays our fee when your facility is used. We never ask exporters for money.</p></div>
+      <div class="vcard rv"><div class="num">Direct</div><h3>Lender to you</h3><p>Funds go from the lender's account to yours. Nothing passes through Sealane Global.</p></div>
     </div>
   </div>
 </section>
 
-<section class="alt" id="calculator">
-  <div class="wrap split">
-    <div class="rv">
-      <p class="eyebrow">Calculator</p>
-      <h2 class="t">What would <b>you receive?</b></h2>
-      <p class="sub">Enter one invoice and move the sliders. The figures update as you go.</p>
-      <ul class="ticks">
-        <li>See the advance, the balance and the lender's fee.</li>
-        <li>Compare 60, 90 and 120 day terms.</li>
-        <li>Weigh the fee against the profit on your next order.</li>
-      </ul>
-    </div>
-    <form class="calc rv s1" id="calc" aria-label="Invoice finance calculator" onsubmit="return false">
-      <h3>One invoice, illustrated</h3>
-      <p class="hint">Example figures only.</p>
-      <div class="field">
-        <label for="inv">Invoice value</label>
-        <div class="money"><span>Rs</span><input id="inv" inputmode="numeric" value="50,00,000" aria-describedby="calc-note"></div>
-      </div>
-      <div class="field"><label for="days">Days until your buyer pays <output id="daysO">90</output></label><input type="range" id="days" min="30" max="180" step="15" value="90"></div>
-      <div class="field"><label for="adv">Advance paid on shipment <output id="advO">80%</output></label><input type="range" id="adv" min="60" max="90" step="5" value="80"></div>
-      <div class="field"><label for="rate">Lender's fee per month <output id="rateO">1.2%</output></label><input type="range" id="rate" min="0.8" max="2" step="0.1" value="1.2"></div>
-      <div class="result" aria-live="polite">
-        <div><span>Paid to you within days of shipping</span><strong id="rAdv"></strong></div>
-        <div><span>Paid to you when the buyer pays</span><strong id="rBal"></strong></div>
-        <div><span>Lender's fee</span><strong id="rFee"></strong></div>
-        <div class="bar2" aria-hidden="true"><i class="a" id="bA"></i><i class="b" id="bB"></i><i class="c" id="bC"></i></div>
-        <div class="legend" aria-hidden="true"><span><i style="background:#11444f"></i>Advance</span><span><i style="background:#6fb3ad"></i>Balance</span><span><i style="background:#f0b23e"></i>Fee</span></div>
-        <div class="big"><span>You receive in total</span><strong id="rTot"></strong></div>
-      </div>
-      <p class="small" id="calc-note">Illustration only. The lender sets the actual advance, fee and any set-up charge, and confirms them in writing before you sign.</p>
-    </form>
-  </div>
-</section>
-
-<section id="check">
+<section class="dark">
   <div class="wrap">
-    <p class="eyebrow rv">Eligibility</p>
-    <h2 class="t rv">Do I <b>qualify?</b></h2>
-    <p class="sub rv">Answer five quick questions. Nothing is sent anywhere; the answer is worked out on this page.</p>
-    <div class="quiz rv s1">
-      <div id="questions"></div>
-      <aside class="verdict" id="verdict" aria-live="polite">
-        <div class="meter" aria-hidden="true"><i id="meter"></i></div>
-        <h3 id="vH">Answer the questions</h3>
-        <div id="vB"><p>Your result will appear here as you go.</p></div>
-      </aside>
+    <p class="eyebrow rv">In four steps</p>
+    <h2 class="t rv">From first call to <i>cash in the bank.</i></h2>
+    <p class="sub rv">The lender decides and pays. We make the introduction and help with the paperwork.</p>
+    <div class="strip rv">
+      <span class="fill"></span>
+      <div class="s"><h3>Talk to us</h3><p>Tell us what you export, who buys it and how long they take to pay.</p></div>
+      <div class="s"><h3>Meet the lender</h3><p>We introduce you to a regulated lender that fits and help you apply.</p></div>
+      <div class="s"><h3>Ship and upload</h3><p>After shipment you send the invoice and receive the advance.</p></div>
+      <div class="s"><h3>Buyer pays</h3><p>On the due date the lender is repaid and releases your balance.</p></div>
     </div>
-  </div>
-</section>
-
-<section class="alt" id="cycles">
-  <div class="wrap">
-    <p class="eyebrow rv">Learn</p>
-    <h2 class="t rv">How trade payments <b>work.</b></h2>
-    <p class="sub rv">Pick a payment method and step through it. The highlighted boxes show who acts at each step.</p>
-    <div class="rv s1">
-      <div class="tabs" role="tablist" aria-label="Payment methods" id="tabs"></div>
-      <div class="stage" role="tabpanel" id="stage" aria-live="polite">
-        <p class="about" id="about"></p>
-        <div class="actors" id="actors"></div>
-        <div class="stepbox"><div class="n" id="sN"></div><h3 id="sH"></h3><p id="sP"></p></div>
-        <div class="ctrl">
-          <button type="button" id="prev">Back</button>
-          <button type="button" id="next" class="primary">Next step</button>
-          <div class="dots" id="dots" aria-label="Steps"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="glossary">
-  <div class="wrap">
-    <p class="eyebrow rv">Reference</p>
-    <h2 class="t rv">Trade finance <b>glossary.</b></h2>
-    <p class="sub rv">The words banks and lenders use, in plain language. Type to search.</p>
-    <input class="search" id="gq" type="search" placeholder="Search a term, for example usance or MT700" aria-label="Search the glossary">
-    <div class="filters" id="gf" role="group" aria-label="Filter by topic"></div>
-    <div class="gl" id="gl"></div>
-    <p class="empty" id="ge" hidden>No term matches that search.</p>
-  </div>
-</section>
-
-<section class="alt" id="safety">
-  <div class="wrap">
-    <p class="eyebrow rv">Stay safe</p>
-    <h2 class="t rv">Offers to <b>walk away from.</b></h2>
-    <p class="sub rv">Exporters and importers lose money every year to instruments that no bank will accept. These are the offers we do not handle, and why.</p>
-    <div class="cols rv s1">
-      <div id="flags"></div>
-      <div class="panel">
-        <h3>How to check an instrument before paying anyone</h3>
-        <ol>
-          <li><strong>Ask your own bank first.</strong> Show the draft to the trade desk of your bank and ask whether they will accept or advise it. If they will not, stop.</li>
-          <li><strong>Check the issuer.</strong> For use in India, the issuing or confirming bank should be an RBI authorised dealer or a well-rated international bank.</li>
-          <li><strong>Ask the beneficiary's bank.</strong> Your supplier's or buyer's bank must also be willing to accept the issuer.</li>
-          <li><strong>Read the claim wording.</strong> A guarantee that needs the issuer's own consent before it can be claimed protects nobody.</li>
-          <li><strong>Do not pay a fee to be "issued" first.</strong> Real bank charges are debited by your bank from your account, against your sanctioned limit.</li>
-        </ol>
-      </div>
-    </div>
+    <p style="margin:44px 0 0" class="rv"><a class="btn ghost" href="how-it-works.html">Watch the money move <span class="arr">&rarr;</span></a></p>
   </div>
 </section>
 
 <section>
-  <div class="wrap">
-    <p class="eyebrow rv">Our role</p>
-    <h2 class="t rv">What we do, and <b>what we do not.</b></h2>
-    <p class="sub rv">We are an introducer and adviser, not a lender.</p>
-    <div class="cols rv s1">
-      <div class="panel"><h3>We do</h3><ul>
-        <li>Introduce exporters to regulated export finance companies and banks.</li>
-        <li>Help you prepare and submit the lender's application.</li>
-        <li>Tell you plainly when financing is not right for you.</li>
-        <li>Explain letters of credit, guarantees and payment terms in simple words.</li></ul></div>
-      <div class="panel"><h3>We do not</h3><ul>
-        <li>Lend money, or hold or transfer client funds.</li>
-        <li>Arrange guarantees, standby letters of credit or proof of funds from offshore or unrated institutions.</li>
-        <li>Promise approval. Only the lender can approve a facility.</li>
-        <li>Charge exporters any fee.</li></ul></div>
+  <div class="wrap split">
+    <figure class="photo rv left" style="margin:0"><img src="assets/img/factory.jpg" alt="Textile machinery on a factory floor" loading="lazy"></figure>
+    <div class="rv right">
+      <p class="eyebrow">Who it is for</p>
+      <h2 class="t">Exporters whose bank limit has <i>not kept up.</i></h2>
+      <ul class="ticks">
+        <li>You export on credit terms of 45 days or more.</li>
+        <li>Your buyers are established companies overseas.</li>
+        <li>Orders are growing faster than your working capital.</li>
+        <li>You would rather not pledge property for every increase.</li>
+      </ul>
+      <a class="btn ink" href="check-your-fit.html">Answer five questions <span class="arr">&rarr;</span></a>
     </div>
   </div>
 </section>
-
-<section class="contact" id="contact">
+<section>
   <div class="wrap">
-    <p class="eyebrow rv" style="color:#37c2b4">Contact</p>
-    <h2 class="t rv" style="color:#fff">Talk to <b>us.</b></h2>
-    <p class="rv">One short call is enough to tell you whether a lender is likely to approve you. Have three things ready: your main export markets, your largest buyers, and their usual payment terms.</p>
-    <div class="box rv s1"><strong>Contact details are being set up.</strong><br>Our phone number and email address will be listed here shortly.</div>
+    <div class="band rv zoom">
+      <div><h2>Not sure it is right for you?</h2><p>One short call is enough to tell. We will say so plainly if it is not.</p></div>
+      <a class="btn" href="about.html#contact">Talk to us <span class="arr">&rarr;</span></a>
+    </div>
   </div>
 </section>
-
 </main>
-
 <footer>
   <div class="wrap">
-    <p>Sealane Global is an advisory firm being set up in India. This is a preview site.</p>
-    <p>Sealane Global is not a bank or lender. Financing is provided by third-party lenders subject to their approval and terms. Sealane Global receives a commission from the lender. The animation, calculator, checker and explanations on this page are general information with example figures, not financial or legal advice.</p>
+    <div class="top">
+      <div>
+        <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 26c8-9 16-9 24 0s16 9 24 0M8 42c8-9 16-9 24 0s16 9 24 0" fill="none" stroke="#e6b866" stroke-width="6" stroke-linecap="round"/></svg><span>Sealane <em>Global</em></span></a>
+        <p style="margin-top:14px">We introduce Indian exporters to regulated lenders for export invoice finance. We do not lend, hold client money or charge exporters.</p>
+      </div>
+      <div><h4>Explore</h4><a href="how-it-works.html">How it works</a><a href="check-your-fit.html">Check your fit</a><a href="learn.html">Learn</a></div>
+      <div><h4>Company</h4><a href="about.html">About</a><a href="stay-safe.html">Stay safe</a><a href="about.html#contact">Contact</a></div>
+    </div>
+    <div class="legal">
+      <p>Sealane Global is an advisory firm being set up in India. This is a preview site.</p>
+      <p>Sealane Global is not a bank or lender. Financing is provided by third-party lenders subject to their approval and terms. Sealane Global receives a commission from the lender. Figures, animations and tools on this site are illustrations and general information, not financial or legal advice.</p>
+    </div>
   </div>
 </footer>
-
-<script>
-(function () {
-  "use strict";
-  var $ = function (id) { return document.getElementById(id); };
-  var inr = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
-  function rs(n) { return "Rs " + inr.format(Math.round(n)); }
-  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-
-  /* ---------- Calculator ---------- */
-  var inv = $("inv"), days = $("days"), adv = $("adv"), rate = $("rate");
-  function calc() {
-    var v = parseInt(inv.value.replace(/[^0-9]/g, ""), 10) || 0;
-    var d = +days.value, a = +adv.value / 100, r = +rate.value / 100;
-    var advance = v * a;
-    var fee = advance * r * (d / 30);
-    var balance = Math.max(0, v - advance - fee);
-    $("daysO").textContent = d;
-    $("advO").textContent = adv.value + "%";
-    $("rateO").textContent = (+rate.value).toFixed(1) + "%";
-    $("rAdv").textContent = rs(advance);
-    $("rBal").textContent = rs(balance);
-    $("rFee").textContent = rs(fee);
-    $("rTot").textContent = rs(advance + balance);
-    var t = v || 1;
-    $("bA").style.width = (advance / t * 100) + "%";
-    $("bB").style.width = (balance / t * 100) + "%";
-    $("bC").style.width = (fee / t * 100) + "%";
-  }
-  [days, adv, rate].forEach(function (x) { x.addEventListener("input", calc); });
-  inv.addEventListener("input", function () {
-    var n = parseInt(inv.value.replace(/[^0-9]/g, ""), 10);
-    inv.value = isNaN(n) ? "" : inr.format(Math.min(n, 9999999999));
-    calc();
-  });
-  calc();
-
-  /* ---------- Eligibility checker ---------- */
-  var QUESTIONS = [
-    { id: "ship", q: "Have you already completed export shipments?", a: [["Yes, regularly", 2], ["A few", 1], ["Not yet", -3]],
-      tip: "Lenders want to see some export history before they set a limit." },
-    { id: "terms", q: "How do your overseas buyers usually pay?", a: [["On credit, 45 days or more", 2], ["On credit, under 45 days", 1], ["Advance or at sight", -3]],
-      tip: "There must be an unpaid invoice to finance. Advance or sight payments leave nothing to fund." },
-    { id: "buyers", q: "Who are your main buyers?", a: [["Established companies", 2], ["A mix", 1], ["New or small buyers", 0]],
-      tip: "The lender is relying on your buyer to pay, so the buyer's standing matters most." },
-    { id: "market", q: "Where are most of your buyers?", a: [["US, UK, Europe, Canada, Australia", 2], ["Gulf or East Asia", 1], ["Elsewhere", 0]],
-      tip: "Each lender covers a set list of buyer countries. Coverage is widest for these markets." },
-    { id: "bank", q: "Is your bank limit enough for your orders?", a: [["No, it holds us back", 2], ["Just about", 1], ["Yes, with room to spare", -1]],
-      tip: "If you have spare bank credit, it is usually cheaper than invoice finance. Use that first." }
-  ];
-  var answers = {};
-  var qWrap = $("questions");
-  QUESTIONS.forEach(function (Q) {
-    var box = el("div", "q");
-    box.appendChild(el("p", null, Q.q));
-    var chips = el("div", "chips");
-    Q.a.forEach(function (opt, i) {
-      var b = el("button", "chip", opt[0]);
-      b.type = "button";
-      b.setAttribute("aria-pressed", "false");
-      b.addEventListener("click", function () {
-        answers[Q.id] = i;
-        Array.prototype.forEach.call(chips.children, function (c, j) { c.setAttribute("aria-pressed", j === i ? "true" : "false"); });
-        verdict();
-      });
-      chips.appendChild(b);
-    });
-    box.appendChild(chips);
-    qWrap.appendChild(box);
-  });
-  function verdict() {
-    var done = Object.keys(answers).length, total = QUESTIONS.length, score = 0, blockers = [], weak = [];
-    QUESTIONS.forEach(function (Q) {
-      if (!(Q.id in answers)) return;
-      var pts = Q.a[answers[Q.id]][1];
-      score += pts;
-      if (pts <= -3) blockers.push(Q.tip); else if (pts <= 0) weak.push(Q.tip);
-    });
-    $("meter").style.width = (done / total * 100) + "%";
-    var v = $("verdict"), h = $("vH"), b = $("vB");
-    b.textContent = "";
-    v.className = "verdict";
-    if (done < total && !blockers.length) {
-      h.textContent = done + " of " + total + " answered";
-      b.appendChild(el("p", null, "Keep going. Your result will appear here."));
-      return;
-    }
-    var list = el("ul");
-    if (blockers.length) {
-      v.classList.add("no");
-      h.textContent = "Probably not a fit right now";
-      b.appendChild(el("p", null, "Export invoice finance is unlikely to work for you at the moment:"));
-      blockers.forEach(function (t) { list.appendChild(el("li", null, t)); });
-      b.appendChild(list);
-      b.appendChild(el("p", null, "This can change as your business does. You are welcome to ask us again later."));
-    } else if (score >= 7) {
-      v.classList.add("good");
-      h.textContent = "You look like a good fit";
-      b.appendChild(el("p", null, "Exporters with your profile are usually worth putting in front of a lender. The lender still makes the final decision after checking you and your buyers."));
-      var a = el("a", "btn", "Talk to us"); a.href = "#contact"; b.appendChild(a);
-    } else {
-      v.classList.add("maybe");
-      h.textContent = "Possibly, with some gaps";
-      b.appendChild(el("p", null, "It may work, depending on the lender. These points will come up:"));
-      weak.forEach(function (t) { list.appendChild(el("li", null, t)); });
-      if (weak.length) b.appendChild(list);
-      var a2 = el("a", "btn", "Talk to us"); a2.href = "#contact"; b.appendChild(a2);
-    }
-  }
-
-  /* ---------- Cycle explorer ---------- */
-  var A = { buyer: "Buyer|importer", ibank: "Issuing bank|buyer's bank", sbank: "Beneficiary's bank|seller's bank", seller: "Seller|exporter", lender: "Lender|export finance company", bbank: "Buyer's own bank|collection" };
-  var CYCLES = [
-    { name: "Export invoice finance", actors: ["seller", "lender", "buyer"],
-      about: "This is the service we help with. No letter of credit is involved; the lender relies on the buyer's promise to pay the invoice.",
-      steps: [
-        ["Exporter gets a limit", "The exporter applies to a lender. The lender checks the exporter and the overseas buyer and sets a limit.", ["seller", "lender"]],
-        ["Goods are shipped", "The exporter ships to the buyer on the agreed credit terms, for example 90 days.", ["seller", "buyer"]],
-        ["Invoice is uploaded", "The exporter sends the invoice and shipping documents to the lender.", ["seller", "lender"]],
-        ["Lender pays the advance", "The lender pays most of the invoice value straight into the exporter's bank account, usually within days.", ["lender", "seller"]],
-        ["Buyer pays on the due date", "The buyer pays the full invoice amount to the lender.", ["buyer", "lender"]],
-        ["Balance is released", "The lender keeps its fee and pays the remaining balance to the exporter.", ["lender", "seller"]]
-      ] },
-    { name: "Sight LC", actors: ["buyer", "ibank", "sbank", "seller"],
-      about: "A sight letter of credit pays the seller as soon as correct documents are presented. The buyer must pay before receiving the documents.",
-      steps: [
-        ["LC is issued", "The issuing bank issues the letter of credit to the beneficiary's bank.", ["ibank", "sbank"]],
-        ["Seller is informed", "The beneficiary's bank tells the seller that the LC has arrived.", ["sbank", "seller"]],
-        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
-        ["Documents go to the seller's bank", "The seller hands the shipping documents to their bank.", ["seller", "sbank"]],
-        ["Documents are presented", "The beneficiary's bank sends the documents to the issuing bank by courier.", ["sbank", "ibank"]],
-        ["Documents are checked", "The issuing bank checks the documents against the LC and informs the buyer.", ["ibank", "buyer"]],
-        ["Buyer pays", "The buyer pays the full LC value to the issuing bank, or pays the beneficiary's bank directly, which then confirms by SWIFT.", ["buyer", "ibank", "sbank"]],
-        ["Documents are released", "Once full payment is received, the issuing bank releases the documents to the buyer.", ["ibank", "buyer"]],
-        ["Goods are collected", "The buyer presents the documents at the port or warehouse and takes the goods.", ["buyer"]]
-      ] },
-    { name: "Usance LC", actors: ["buyer", "ibank", "sbank", "seller"],
-      about: "A usance letter of credit gives the buyer time to pay after delivery, commonly 30, 60 or 90 days and sometimes up to 120.",
-      steps: [
-        ["LC is issued", "The issuing bank issues the letter of credit to the beneficiary's bank.", ["ibank", "sbank"]],
-        ["Seller is informed", "The beneficiary's bank tells the seller that the LC has arrived.", ["sbank", "seller"]],
-        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
-        ["Documents go to the seller's bank", "The seller hands the shipping documents to their bank.", ["seller", "sbank"]],
-        ["Documents are presented", "The beneficiary's bank sends the documents to the issuing bank by courier.", ["sbank", "ibank"]],
-        ["Documents are checked", "The issuing bank checks the documents and informs the buyer.", ["ibank", "buyer"]],
-        ["Payment or consent", "Either the buyer pays in full, or the seller's bank sends a consent message by SWIFT allowing the documents to be released before payment.", ["buyer", "ibank", "sbank"]],
-        ["Documents are released", "On full payment or the consent message, the issuing bank releases the documents to the buyer. Without full payment, the amount falls due at the end of the usance period.", ["ibank", "buyer"]],
-        ["Goods are collected", "The buyer presents the documents at the port or warehouse and takes the goods.", ["buyer"]]
-      ] },
-    { name: "Usance LC with collection", actors: ["buyer", "bbank", "ibank", "sbank", "seller"],
-      about: "The same as a usance LC, except the documents are routed through the buyer's own bank, which hands them over on a collection basis.",
-      steps: [
-        ["LC is issued", "The issuing bank issues the letter of credit to the beneficiary's bank.", ["ibank", "sbank"]],
-        ["Seller is informed", "The beneficiary's bank tells the seller that the LC has arrived.", ["sbank", "seller"]],
-        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
-        ["Documents go to the seller's bank", "The seller hands the shipping documents to their bank.", ["seller", "sbank"]],
-        ["Documents are presented", "The beneficiary's bank sends the documents to the issuing bank by courier.", ["sbank", "ibank"]],
-        ["Documents are checked", "The issuing bank checks the documents and informs the buyer.", ["ibank", "buyer"]],
-        ["Buyer's bank is asked to handle collection", "The issuing bank asks the buyer's own bank to handle the documents on a collection basis and, if it agrees, couriers them there.", ["ibank", "bbank"]],
-        ["Buyer collects the documents", "The buyer collects the documents from their own bank.", ["bbank", "buyer"]],
-        ["Goods are collected", "The buyer presents the documents at the port or warehouse and takes the goods.", ["buyer"]]
-      ] },
-    { name: "Standby LC or bank guarantee", actors: ["buyer", "ibank", "sbank", "seller"],
-      about: "A standby LC or guarantee is a safety net, not the payment method. The bank pays only if the buyer fails to pay or perform.",
-      steps: [
-        ["Instrument is issued", "The issuing bank sends the standby LC or guarantee to the beneficiary's bank.", ["ibank", "sbank"]],
-        ["Seller is informed", "The beneficiary's bank tells the seller the instrument has been received.", ["sbank", "seller"]],
-        ["Goods are shipped", "The seller sends the goods to the port or warehouse.", ["seller"]],
-        ["Documents go straight to the buyer", "The seller sends the shipping documents directly to the buyer, not through the banks.", ["seller", "buyer"]],
-        ["Goods are collected", "The buyer presents the documents and takes the goods, then pays the seller as agreed. The seller claims on the instrument only if that payment does not come.", ["buyer"]]
-      ] }
-  ];
-  var cur = 0, step = 0;
-  var tabs = $("tabs");
-  CYCLES.forEach(function (c, i) {
-    var t = el("button", "tab", c.name);
-    t.type = "button"; t.setAttribute("role", "tab");
-    t.addEventListener("click", function () { cur = i; step = 0; drawCycle(); });
-    tabs.appendChild(t);
-  });
-  function drawCycle() {
-    var c = CYCLES[cur], s = c.steps[step];
-    Array.prototype.forEach.call(tabs.children, function (t, i) { t.setAttribute("aria-selected", i === cur ? "true" : "false"); });
-    $("about").textContent = c.about;
-    var ac = $("actors"); ac.textContent = "";
-    c.actors.forEach(function (k) {
-      var parts = A[k].split("|");
-      var d = el("div", "actor" + (s[2].indexOf(k) > -1 ? " on" : ""), parts[0]);
-      d.appendChild(el("small", null, parts[1]));
-      ac.appendChild(d);
-    });
-    $("sN").textContent = "Step " + (step + 1) + " of " + c.steps.length;
-    $("sH").textContent = s[0];
-    $("sP").textContent = s[1];
-    $("prev").disabled = step === 0;
-    $("next").textContent = step === c.steps.length - 1 ? "Start again" : "Next step";
-    var dots = $("dots"); dots.textContent = "";
-    c.steps.forEach(function (_, i) {
-      var b = el("button", i === step ? "cur" : (i < step ? "done" : ""), String(i + 1));
-      b.type = "button"; b.setAttribute("aria-label", "Go to step " + (i + 1));
-      b.addEventListener("click", function () { step = i; drawCycle(); });
-      dots.appendChild(b);
-    });
-  }
-  $("prev").addEventListener("click", function () { if (step > 0) { step--; drawCycle(); } });
-  $("next").addEventListener("click", function () { step = step === CYCLES[cur].steps.length - 1 ? 0 : step + 1; drawCycle(); });
-  drawCycle();
-
-  /* ---------- Glossary ---------- */
-  var TERMS = [
-    ["Letter of credit (LC)", "Instruments", "A bank's written promise to pay the seller, provided the seller presents the documents listed in the LC. It moves the payment risk from the buyer to the buyer's bank."],
-    ["Sight LC", "Instruments", "A letter of credit that is paid as soon as correct documents are presented and checked."],
-    ["Usance LC", "Instruments", "A letter of credit that is paid after an agreed credit period, so the buyer receives the goods first and pays later."],
-    ["Usance period", "Payment terms", "The credit period on a usance LC, usually 30, 60 or 90 days and sometimes as long as 120."],
-    ["Standby letter of credit (SBLC)", "Instruments", "A bank's promise to pay the seller only if the buyer fails to pay. It sits in the background as security and is not the normal payment route."],
-    ["Bank guarantee (BG)", "Instruments", "A bank's promise to cover a loss up to a fixed amount and until a fixed expiry date if its customer does not do what a contract requires."],
-    ["Performance guarantee", "Instruments", "A bank guarantee that pays the beneficiary if the bank's customer fails to deliver or complete the work as agreed."],
-    ["Demand guarantee", "Instruments", "A guarantee that the bank must pay when the beneficiary makes a compliant written demand, without first proving the underlying dispute."],
-    ["Bid or tender bond", "Instruments", "A guarantee given with a tender, showing the bidder will sign the contract if it wins."],
-    ["Post-shipment finance", "Financing", "Credit given to an exporter after the goods are shipped and until the buyer pays."],
-    ["Export invoice finance (factoring)", "Financing", "A lender pays most of an export invoice soon after shipment and collects from the overseas buyer on the due date. Also called invoice discounting."],
-    ["Advance rate", "Financing", "The share of the invoice the lender pays upfront, commonly 80 to 90 percent. The rest follows when the buyer pays."],
-    ["Recourse", "Financing", "Whether the lender can recover the money from the exporter if the buyer does not pay. With recourse it can; without recourse the lender bears that loss."],
-    ["Collateral", "Financing", "An asset, such as property or a fixed deposit, pledged to a lender as security."],
-    ["Applicant", "Parties", "The party that asks its bank to issue an LC or guarantee, normally the buyer."],
-    ["Beneficiary", "Parties", "The party in whose favour an LC or guarantee is issued, normally the seller."],
-    ["Issuing bank", "Parties", "The buyer's bank, which issues the LC or guarantee and carries the obligation to pay."],
-    ["Advising bank", "Parties", "The bank, usually in the seller's country, that receives the LC, checks it is authentic and passes it to the seller."],
-    ["Confirming bank", "Parties", "A second bank that adds its own promise to pay on top of the issuing bank's, used when the seller does not want to rely on the issuing bank alone."],
-    ["Authorised Dealer (AD Category-I) bank", "Parties", "A bank licensed by the Reserve Bank of India to handle foreign exchange and trade transactions. Trade instruments used in India should come through such a bank."],
-    ["Proforma invoice", "Documents", "A seller's quotation in invoice form, issued before shipment. An LC is usually opened against it."],
-    ["Bill of lading", "Documents", "The shipping line's receipt for the goods and the document needed to collect them at the destination port."],
-    ["Collection basis", "Payment terms", "Banks pass documents from seller to buyer and collect payment, but give no promise to pay themselves."],
-    ["Partial shipment", "Payment terms", "Whether the seller may ship the order in more than one lot. The LC states if this is allowed."],
-    ["Trans-shipment", "Payment terms", "Moving the goods from one vessel or mode of transport to another on the way. The LC states if this is allowed."],
-    ["Transferable LC", "Instruments", "An LC that the first beneficiary, often a trader, can pass on in whole or part to the actual supplier."],
-    ["FOB, CFR, CIF, DDP", "Payment terms", "Standard delivery terms that fix who pays for freight, insurance and duty. Under FOB the buyer arranges freight; under CFR the seller pays freight; under CIF the seller pays freight and insurance; under DDP the seller delivers with duty paid."],
-    ["SWIFT", "SWIFT messages", "The secure messaging network banks use to send each other payment instructions and trade instruments."],
-    ["MT700", "SWIFT messages", "The SWIFT message an issuing bank sends to the advising bank to issue a letter of credit, setting out its terms."],
-    ["MT760", "SWIFT messages", "The SWIFT message used between banks to issue a guarantee or a standby letter of credit."],
-    ["MT900", "SWIFT messages", "Confirmation of debit: tells an account holder that an amount has been taken from its account."],
-    ["MT910", "SWIFT messages", "Confirmation of credit: tells an account holder that funds have been added to its account."],
-    ["MT202", "SWIFT messages", "A bank-to-bank transfer instruction, telling each bank in the chain the amount, currency and receiving bank."],
-    ["UCP 600", "Rules", "The International Chamber of Commerce rules that govern most letters of credit worldwide."],
-    ["URDG 758", "Rules", "The International Chamber of Commerce rules that govern demand guarantees."]
-  ];
-  var cats = ["All"].concat(TERMS.map(function (t) { return t[1]; }).filter(function (c, i, a) { return a.indexOf(c) === i; }));
-  var gCat = "All", gf = $("gf"), gl = $("gl"), gq = $("gq");
-  cats.forEach(function (c) {
-    var b = el("button", "chip", c); b.type = "button"; b.setAttribute("aria-pressed", c === gCat ? "true" : "false");
-    b.addEventListener("click", function () {
-      gCat = c;
-      Array.prototype.forEach.call(gf.children, function (x) { x.setAttribute("aria-pressed", x.textContent === c ? "true" : "false"); });
-      drawTerms();
-    });
-    gf.appendChild(b);
-  });
-  function drawTerms() {
-    var q = gq.value.trim().toLowerCase(), n = 0;
-    gl.textContent = "";
-    TERMS.slice().sort(function (a, b) { return a[0].localeCompare(b[0]); }).forEach(function (t) {
-      if (gCat !== "All" && t[1] !== gCat) return;
-      if (q && (t[0] + " " + t[2]).toLowerCase().indexOf(q) < 0) return;
-      var d = el("div", "term");
-      d.appendChild(el("div", "tag", t[1]));
-      d.appendChild(el("h3", null, t[0]));
-      d.appendChild(el("p", null, t[2]));
-      gl.appendChild(d); n++;
-    });
-    $("ge").hidden = n > 0;
-  }
-  gq.addEventListener("input", drawTerms);
-  drawTerms();
-
-  /* ---------- Red flags ---------- */
-  var FLAGS = [
-    ["Guarantees or standby LCs from banks nobody has heard of", "Instruments from unrated or offshore issuers are routinely refused by Indian banks and by banks in major trading countries. You pay the fee and the beneficiary's bank will not accept the paper."],
-    ["\"Leased\" or \"monetised\" bank instruments", "Offers to rent a guarantee or standby LC, or to turn one into cash, are a long-running pattern of advance-fee fraud. Genuine banks issue against a customer's own sanctioned limit."],
-    ["Proof of funds or blocked funds for hire", "A letter showing money that is not yours proves nothing and can amount to misrepresentation to whoever relies on it."],
-    ["Safe keeping receipts (SKRs)", "A receipt saying an asset is held somewhere is not a payment promise and cannot be used as security in ordinary trade."],
-    ["One-way or two-way MT103, \"MT103/202\", KTT, server-to-server transfers", "These labels are not real banking products. An MT103 is simply a payment message; nobody can sell one as an investment or a guarantee."],
-    ["Historical bonds, treasury notes and similar \"assets\" offered as security", "Old or exotic bonds, promissory notes and international bills of exchange are common props in financing fraud and are not accepted by trade finance desks."],
-    ["Guarantees that need the issuer's consent to claim", "If the wording says the issuer must first agree before the beneficiary can demand payment, the instrument gives the beneficiary no real protection."],
-    ["Full fee upfront, non-refundable even if the bank rejects it", "If the contract says you owe the fee whether or not the beneficiary's bank accepts the instrument, the risk is entirely yours."]
-  ];
-  var fw = $("flags");
-  FLAGS.forEach(function (f, i) {
-    var d = document.createElement("details"); if (i === 0) d.open = true;
-    d.appendChild(el("summary", null, f[0]));
-    d.appendChild(el("p", null, f[1]));
-    fw.appendChild(d);
-  });
-})();
-
-</script>
-<script>
-(function () {
-  "use strict";
-  var $ = function (id) { return document.getElementById(id); };
-  var SVG = "http://www.w3.org/2000/svg";
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var inr = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 });
-
-  /* ---------- Nav turns solid after the hero starts scrolling ---------- */
-  var bar = $("bar");
-  function onScroll() { bar.classList.toggle("solid", window.scrollY > 40); }
-  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
-  /* ---------- Containers on the ship ---------- */
-  var cols = ["#d9532f", "#e88a2a", "#2f6fb3", "#3aa0a8", "#c8372d", "#e6c04a", "#2d8a57", "#8d3b2b", "#e9eef0", "#1f4e8c", "#f08a3c"];
-  var boxes = $("boxes"), seed = 11;
-  function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
-  for (var r = 0; r < 14; r++) {
-    for (var c = 0; c < 4; c++) {
-      if (r === 0 && (c === 0 || c === 3)) continue;
-      var b = document.createElementNS(SVG, "rect");
-      b.setAttribute("x", -48 + c * 24); b.setAttribute("y", -214 + r * 29);
-      b.setAttribute("width", 22); b.setAttribute("height", 27); b.setAttribute("rx", 1.5);
-      b.setAttribute("fill", cols[Math.floor(rnd() * cols.length)]);
-      boxes.appendChild(b);
-      var l = document.createElementNS(SVG, "rect");
-      l.setAttribute("x", -48 + c * 24); l.setAttribute("y", -214 + r * 29 + 13);
-      l.setAttribute("width", 22); l.setAttribute("height", 1.2); l.setAttribute("fill", "rgba(0,0,0,0.28)");
-      boxes.appendChild(l);
-    }
-  }
-
-  /* ---------- Sector marquee (sectors taken from the firm's exporter research list) ---------- */
-  var SECTORS = ["Basmati rice", "Knitwear and garments", "Home textiles", "Carpets and rugs", "Hand tools", "Auto components", "Bicycle parts", "Pharmaceuticals", "Scientific instruments", "Sports goods", "Leather and footwear", "Brassware and handicrafts", "Spices", "Seafood", "Tea and coffee", "Specialty chemicals", "Ceramics and tiles", "Engineering goods"];
-  var track = $("track");
-  for (var k = 0; k < 2; k++) SECTORS.forEach(function (s) { var e = document.createElement("span"); e.textContent = s; if (k) e.setAttribute("aria-hidden", "true"); track.appendChild(e); });
-
-  /* ---------- Reveal on scroll ---------- */
-  var rv = document.querySelectorAll(".rv");
-  if ("IntersectionObserver" in window && !reduce) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    rv.forEach(function (e) { io.observe(e); });
-  } else { rv.forEach(function (e) { e.classList.add("in"); }); }
-
-  /* ---------- Money flow animation ---------- */
-  var FLOW = [
-    { t: "Sealane introduces the exporter", d: "We match the exporter with a regulated lender and help with the application. The lender checks the exporter and the buyer and sets a limit.", lanes: ["L_intro1", "L_intro2"], nodes: ["exporter", "sealane", "lender"], tok: ["", "#37c2b4"], recv: 0, day: "Before shipment" },
-    { t: "Exporter ships the goods", d: "Goods and a Rs 50,00,000 invoice go to the overseas buyer on 90-day credit terms.", lanes: ["L_goods"], nodes: ["exporter", "buyer"], tok: ["\u25A0", "#37c2b4"], recv: 0, day: "Day 0" },
-    { t: "Invoice goes to the lender", d: "The exporter uploads the invoice and shipping documents to the lender.", lanes: ["L_doc"], nodes: ["exporter", "lender"], tok: ["\u2261", "#ffffff"], recv: 0, day: "Day 1" },
-    { t: "Lender pays the advance", d: "The lender pays 80% of the invoice, Rs 40,00,000, straight into the exporter's bank account.", lanes: ["L_adv"], nodes: ["lender", "exporter"], tok: ["Rs", "#f0b23e"], recv: 4000000, day: "Day 2" },
-    { t: "Buyer pays on the due date", d: "The overseas buyer pays the full Rs 50,00,000 to the lender.", lanes: ["L_pay"], nodes: ["buyer", "lender"], tok: ["Rs", "#f0b23e"], recv: 4000000, day: "Day 90" },
-    { t: "Lender releases the balance", d: "The lender keeps its fee of about Rs 1,44,000 and pays the remaining Rs 8,56,000 to the exporter.", lanes: ["L_adv"], nodes: ["lender", "exporter"], tok: ["Rs", "#f0b23e"], recv: 4856000, day: "Day 91" },
-    { t: "Lender pays Sealane's commission", d: "Our fee comes out of the lender's own earnings. The exporter pays Sealane Global nothing.", lanes: ["L_fee"], nodes: ["lender", "sealane"], tok: ["Rs", "#f0b23e"], recv: 4856000, day: "Later" }
-  ];
-  var list = $("fsteps"), token = $("token"), tkBg = $("tk_bg"), tkTx = $("tk_tx");
-  var cur = -1, playing = !reduce, raf = 0, timer = 0, shown = 0, visible = false, started = false;
-
-  FLOW.forEach(function (s, i) {
-    var li = document.createElement("li");
-    var n = document.createElement("span"); n.className = "num"; n.textContent = i + 1;
-    var w = document.createElement("div");
-    var st = document.createElement("strong"); st.textContent = s.t;
-    var d = document.createElement("span"); d.className = "d"; d.textContent = s.d;
-    w.appendChild(st); w.appendChild(d); li.appendChild(n); li.appendChild(w);
-    li.tabIndex = 0; li.setAttribute("role", "button");
-    function go() { playing = false; $("fPlay").textContent = "Play"; run(i); }
-    li.addEventListener("click", go);
-    li.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
-    list.appendChild(li);
-  });
-
-  function countTo(v) {
-    var from = shown, t0 = performance.now();
-    if (reduce || from === v) { shown = v; $("mRecv").textContent = "Rs " + inr.format(v); return; }
-    (function tick(now) {
-      var p = Math.min(1, (now - t0) / 900), e = 1 - Math.pow(1 - p, 3);
-      shown = Math.round(from + (v - from) * e);
-      $("mRecv").textContent = "Rs " + inr.format(shown);
-      if (p < 1) requestAnimationFrame(tick);
-    })(t0);
-  }
-  function clearMarks() {
-    document.querySelectorAll(".lane.on").forEach(function (e) { e.classList.remove("on"); });
-    document.querySelectorAll(".node.on").forEach(function (e) { e.classList.remove("on"); });
-  }
-  function run(i) {
-    cancelAnimationFrame(raf); clearTimeout(timer);
-    cur = i; var s = FLOW[i];
-    clearMarks();
-    Array.prototype.forEach.call(list.children, function (li, j) { li.className = j === i ? "on" : (j < i ? "done" : ""); });
-    s.nodes.forEach(function (n) { $("N_" + n).classList.add("on"); });
-    s.lanes.forEach(function (l) { $(l).classList.add("on"); });
-    $("mDay").textContent = s.day;
-    var before = i > 0 ? FLOW[i - 1].recv : 0;
-    if (shown !== before && s.recv !== before) { shown = before; }
-    tkBg.setAttribute("fill", s.tok[1]); tkTx.textContent = s.tok[0];
-    tkTx.setAttribute("font-size", s.tok[0] === "Rs" ? 20 : 26);
-    if (reduce) { token.classList.remove("show"); countTo(s.recv); return; }
-    var paths = s.lanes.map(function (l) { return $(l); });
-    var lens = paths.map(function (p) { return p.getTotalLength(); });
-    var total = lens.reduce(function (a, b) { return a + b; }, 0);
-    var dur = 1500 + total * 1.6, t0 = performance.now();
-    token.classList.add("show");
-    (function frame(now) {
-      var p = Math.min(1, (now - t0) / dur);
-      var e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
-      var dist = e * total, k = 0;
-      while (k < lens.length - 1 && dist > lens[k]) { dist -= lens[k]; k++; }
-      var pt = paths[k].getPointAtLength(Math.min(dist, lens[k]));
-      token.setAttribute("transform", "translate(" + pt.x + "," + pt.y + ")");
-      if (p < 1) { raf = requestAnimationFrame(frame); return; }
-      countTo(s.recv);
-      timer = setTimeout(function () {
-        token.classList.remove("show");
-        if (playing && visible) timer = setTimeout(function () { run((i + 1) % FLOW.length); }, i === FLOW.length - 1 ? 2200 : 500);
-      }, 900);
-    })(t0);
-  }
-  $("fPlay").addEventListener("click", function () {
-    playing = !playing; this.textContent = playing ? "Pause" : "Play";
-    if (playing) run(cur < 0 ? 0 : (cur + 1) % FLOW.length);
-  });
-  $("fReplay").addEventListener("click", function () { shown = 0; playing = !reduce; $("fPlay").textContent = playing ? "Pause" : "Play"; run(0); });
-  if (reduce) $("fPlay").textContent = "Play";
-
-  var board = document.querySelector(".board");
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (es) {
-      visible = es[0].isIntersecting;
-      if (visible && !started) { started = true; run(0); }
-      else if (visible && playing && cur >= 0) { run(cur); }
-    }, { threshold: 0.35 }).observe(board);
-  } else { visible = true; run(0); }
-})();
-</script>
-
+<script src="assets/site.js"></script>
 </body>
 </html>
