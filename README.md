@@ -1,3 +1,3 @@
-# Sealane Global
+# Trade Finance Advisors
 
-Preview website for Sealane Global. Served with GitHub Pages from the `main` branch.
+Preview website. Served with GitHub Pages from the `main` branch.

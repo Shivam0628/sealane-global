@@ -1,4 +1,4 @@
-/* Sealane Global: shared behaviour (navigation, motion, hero card, money flow, timeline) */
+/* Trade Finance Advisors: shared behaviour (navigation, motion, hero card, money flow, timeline) */
 (function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
@@ -100,7 +100,7 @@
   var list = $("fsteps");
   if (list) {
     var FLOW = [
-      { t: "Sealane introduces the exporter", d: "We match the exporter with a regulated lender and help with the application. The lender checks the exporter and the buyer and sets a limit.", lanes: ["L_intro1", "L_intro2"], soft: 1, from: "exporter", to: "lender", nodes: ["exporter", "sealane", "lender"], tok: ["", "#7fd6cb"], recv: 0, day: "Before shipment" },
+      { t: "We introduce the exporter", d: "We match the exporter with a regulated lender and help with the application. The lender checks the exporter and the buyer and sets a limit.", lanes: ["L_intro1", "L_intro2"], soft: 1, from: "exporter", to: "lender", nodes: ["exporter", "sealane", "lender"], tok: ["", "#7fd6cb"], recv: 0, day: "Before shipment" },
       { t: "Exporter ships the goods", d: "Goods and a Rs 50,00,000 invoice go to the overseas buyer on 90-day credit terms.", lanes: ["L_goods"], soft: 1, to: "buyer", nodes: ["exporter", "buyer"], tok: ["\u25A0", "#7fd6cb"], recv: 0, day: "Day 0" },
       { t: "Invoice goes to the lender", d: "The exporter uploads the invoice and shipping documents to the lender.", lanes: ["L_doc"], to: "lender", nodes: ["exporter", "lender"], tok: ["\u2261", "#ffffff"], recv: 0, day: "Day 1" },
       { t: "Lender pays the advance", d: "The lender pays 80% of the invoice, Rs 40,00,000, straight into the exporter's bank account.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4000000, day: "Day 2" },
@@ -203,7 +203,7 @@
   }
 })();
 
-/* Sealane Global: page tools (calculator, checker, payment cycles, glossary, warning list) */
+/* Trade Finance Advisors: page tools (calculator, checker, payment cycles, glossary, warning list) */
 (function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
