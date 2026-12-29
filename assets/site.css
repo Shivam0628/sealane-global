@@ -41,7 +41,8 @@ header.bar .wrap { display: flex; align-items: center; gap: 34px; height: 72px; 
 .brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-family: var(--sans); font-size: 16.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
 .brand svg { width: 30px; height: 30px; flex: none; }
 .brand img { width: 38px; height: auto; flex: none; }
-.brand em { font-style: normal; color: var(--brass-lt); }
+.brand .bn { display: flex; flex-direction: column; line-height: 1.12; }
+.brand em { font-style: normal; color: var(--brass-lt); font-size: 0.7em; font-weight: 600; letter-spacing: 0.36em; margin-top: 3px; }
 nav.main { display: flex; gap: 6px; flex: 1; }
 nav.main a { color: rgba(255,255,255,0.76); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 8px; position: relative; transition: color 0.2s ease; }
 nav.main a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 3px; height: 2px; background: var(--brass-lt); transform: scaleX(0); transform-origin: left; transition: transform 0.3s var(--ease); }
