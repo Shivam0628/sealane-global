@@ -373,3 +373,7 @@ footer .legal { padding-top: 22px; font-size: 13px; }
   .js .rv, .js .fadeup, .js .line > span { opacity: 1; transform: none; }
   @view-transition { navigation: none; }
 }
+
+/* members */
+.member .av { width: 64px; height: 64px; border-radius: 50%; background: var(--ink); color: var(--brass-lt); font-family: var(--sans); font-weight: 700; font-size: 20px; letter-spacing: 0.04em; display: grid; place-items: center; margin-bottom: 14px; }
+.member p a { color: var(--ink-3); text-decoration: none; }
