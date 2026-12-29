@@ -125,11 +125,11 @@
   if (list) {
     var FLOW = [
       { t: "We introduce the exporter", d: "We match the exporter with a regulated lender and help with the application. The lender checks the exporter and the buyer and sets a limit.", lanes: ["L_intro1", "L_intro2"], soft: 1, from: "exporter", to: "lender", nodes: ["exporter", "sealane", "lender"], tok: ["", "#7fd6cb"], recv: 0, day: "Before shipment" },
-      { t: "Exporter ships the goods", d: "Goods and a Rs 50,00,000 invoice go to the overseas buyer on 90-day credit terms.", lanes: ["L_goods"], soft: 1, to: "buyer", nodes: ["exporter", "buyer"], tok: ["\u25A0", "#7fd6cb"], recv: 0, day: "Day 0" },
+      { t: "Exporter ships the goods", d: "Goods and the invoice go to the overseas buyer on the agreed credit terms.", lanes: ["L_goods"], soft: 1, to: "buyer", nodes: ["exporter", "buyer"], tok: ["\u25A0", "#7fd6cb"], recv: 0, day: "Day 0" },
       { t: "Invoice goes to the lender", d: "The exporter uploads the invoice and shipping documents to the lender.", lanes: ["L_doc"], to: "lender", nodes: ["exporter", "lender"], tok: ["\u2261", "#ffffff"], recv: 0, day: "Day 1" },
-      { t: "Lender pays the advance", d: "The lender pays 80% of the invoice, Rs 40,00,000, straight into the exporter's bank account.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4000000, day: "Day 2" },
-      { t: "Buyer pays on the due date", d: "The overseas buyer pays the full Rs 50,00,000 to the lender.", lanes: ["L_pay"], to: "lender", nodes: ["buyer", "lender"], tok: ["Rs", "#e6b866"], recv: 4000000, day: "Day 90" },
-      { t: "Lender releases the balance", d: "The lender keeps its fee of about Rs 1,44,000 and pays the remaining Rs 8,56,000 to the exporter.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4856000, day: "Day 91" }
+      { t: "Lender pays the advance", d: "The lender pays most of the invoice value straight into the exporter's bank account.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4000000, day: "Day 2" },
+      { t: "Buyer pays on the due date", d: "The overseas buyer pays the full invoice amount to the lender.", lanes: ["L_pay"], to: "lender", nodes: ["buyer", "lender"], tok: ["Rs", "#e6b866"], recv: 4000000, day: "Day 90" },
+      { t: "Lender releases the balance", d: "The lender deducts its fee and pays the remaining balance to the exporter.", lanes: ["L_adv"], to: "exporter", nodes: ["lender", "exporter"], tok: ["Rs", "#e6b866"], recv: 4856000, day: "Day 91" }
     ];
     var token = $("token"), tkBg = $("tk_bg"), tkTx = $("tk_tx"), tr1 = $("trail1"), tr2 = $("trail2"), ring = $("ring");
     var cur = -1, playing = !reduce, raf = 0, timer = 0, got = 0, visible = false, started = false;
@@ -162,12 +162,11 @@
       s.nodes.forEach(function (n) { $("N_" + n).classList.add("on"); });
       s.lanes.forEach(function (l) { $(l).classList.add("on"); if (s.soft) $(l).classList.add("soft"); });
       $("mDay").textContent = s.day;
-      var before = i > 0 ? FLOW[i - 1].recv : 0;
-      if (got !== before) { got = before; $("mRecv").textContent = rs(got); }
+      $("mStage").textContent = s.t;
       tkBg.setAttribute("fill", s.tok[1]); tkTx.textContent = s.tok[0];
       tkTx.setAttribute("font-size", s.tok[0] === "Rs" ? 20 : 26);
       tr1.setAttribute("fill", s.tok[1]); tr2.setAttribute("fill", s.tok[1]);
-      if (reduce) { countTo($("mRecv"), got, s.recv, 0); got = s.recv; return; }
+      if (reduce) { return; }
       var paths = s.lanes.map(function (l) { return $(l); });
       var lens = paths.map(function (p) { return p.getTotalLength(); });
       var total = lens.reduce(function (a, b) { return a + b; }, 0);
@@ -185,7 +184,6 @@
         place(token, at(dist)); place(tr1, at(dist - 26)); place(tr2, at(dist - 52));
         if (p < 1) { raf = requestAnimationFrame(frame); return; }
         pulse(s.to);
-        countTo($("mRecv"), got, s.recv, 900); got = s.recv;
         timer = setTimeout(function () {
           [token, tr1, tr2].forEach(function (x) { x.classList.remove("show"); });
           if (playing && visible) timer = setTimeout(function () { if (i === FLOW.length - 1) got = 0; run((i + 1) % FLOW.length); }, i === FLOW.length - 1 ? 2400 : 450);

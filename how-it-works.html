@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=202612291355">
+<link rel="stylesheet" href="assets/site.css?v=202612291356">
 <script>document.documentElement.className = "js";</script>
 </head>
 <body>
@@ -29,7 +29,7 @@
   <div class="wrap">
     <p class="eyebrow fadeup">How it works</p>
     <h1><span class="line"><span>Follow one invoice from <i>port to paid.</i></span></span></h1>
-    <p class="fadeup d1">A Rs 50 lakh shipment on 90-day terms, shown step by step. The lender funds the exporter; we make the introduction and never touch the money.</p>
+    <p class="fadeup d1">One export shipment on credit terms, shown step by step. The lender funds the exporter; we make the introduction.</p>
   </div>
 </div>
 
@@ -67,14 +67,13 @@
       <g id="token"><circle r="25" fill="#e6b866" id="tk_bg"/><text id="tk_tx" text-anchor="middle" y="7" font-size="20" font-weight="700" fill="#1c1300" font-family="Inter, sans-serif">Rs</text></g>
     </svg></div>
         <div class="meters">
-          <div class="mtr"><span>Exporter has received</span><strong class="g" id="mRecv">Rs 0</strong></div>
+          <div class="mtr"><span>Stage</span><strong class="g" id="mStage" style="font-size:20px">Introduction</strong></div>
           <div class="mtr"><span>Timeline</span><strong id="mDay">Day 0</strong></div>
         </div>
       </div>
       <div class="rv right">
         <ol class="fsteps" id="fsteps"></ol>
         <div class="fctrl"><button type="button" id="fPlay">Pause</button><button type="button" id="fReplay">Replay</button></div>
-        <p class="fnote">Example figures: 80% advance and a fee of about 1.2% a month. The lender sets the real terms.</p>
       </div>
     </div>
   </div>
@@ -87,11 +86,11 @@
     <p class="sub rv">Scroll to move through the timeline.</p>
     <div class="tl" id="tl">
       <span class="bar"></span>
-      <div class="ev"><div class="day">Day 0</div><h3>Goods leave the factory</h3><p>You ship to your buyer and raise an invoice for Rs 50,00,000, payable in 90 days.</p></div>
+      <div class="ev"><div class="day">Day 0</div><h3>Goods leave the factory</h3><p>You ship to your buyer and raise the invoice, payable in 90 days.</p></div>
       <div class="ev"><div class="day">Day 1</div><h3>Invoice uploaded</h3><p>You send the invoice and shipping documents to the lender.</p></div>
-      <div class="ev"><div class="day">Day 2</div><h3>Advance in your account</h3><p>The lender pays 80% directly to you. You can buy material for the next order.</p><span class="amt">+ Rs 40,00,000</span></div>
+      <div class="ev"><div class="day">Day 2</div><h3>Advance in your account</h3><p>The lender pays most of the invoice value directly to you. You can buy material for the next order.</p></div>
       <div class="ev"><div class="day">Day 90</div><h3>Your buyer pays</h3><p>The buyer settles the full invoice with the lender on the due date.</p></div>
-      <div class="ev"><div class="day">Day 91</div><h3>Balance released</h3><p>The lender deducts its fee of about Rs 1,44,000 and sends you the rest.</p><span class="amt">+ Rs 8,56,000</span></div>
+      <div class="ev"><div class="day">Day 91</div><h3>Balance released</h3><p>The lender deducts its fee and sends you the rest.</p></div>
     </div>
   </div>
 </section>
@@ -151,6 +150,6 @@
     </div>
   </div>
 </footer>
-<script src="assets/site.js?v=202612291355"></script>
+<script src="assets/site.js?v=202612291356"></script>
 </body>
 </html>
