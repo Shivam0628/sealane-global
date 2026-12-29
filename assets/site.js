@@ -52,7 +52,7 @@
   /* ---------- Home hero: background photos change every few seconds ---------- */
   var heroBgs = document.querySelectorAll("#hero .bg");
   if (heroBgs.length > 1) {   // runs even with reduced motion: the photo then switches without a fade
-    var HERO_EVERY = 7000, heroAt = 0;
+    var HERO_EVERY = 4000, heroAt = 0;
     var loadBg = function (el, done) {
       var src = el.getAttribute("data-src");
       if (!src) { done(); return; }
