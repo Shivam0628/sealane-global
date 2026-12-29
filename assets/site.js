@@ -49,6 +49,30 @@
     o.observe(n);
   });
 
+  /* ---------- Home hero: background photos change every few seconds ---------- */
+  var heroBgs = document.querySelectorAll("#hero .bg");
+  if (heroBgs.length > 1 && !reduce) {
+    var HERO_EVERY = 7000, heroAt = 0;
+    var loadBg = function (el, done) {
+      var src = el.getAttribute("data-src");
+      if (!src) { done(); return; }
+      var im = new Image();
+      im.onload = function () { el.style.backgroundImage = "url(" + src + ")"; el.removeAttribute("data-src"); done(); };
+      im.onerror = function () { el.parentNode.removeChild(el); done(true); };
+      im.src = src;
+    };
+    setInterval(function () {
+      if (document.hidden) return;
+      var list = document.querySelectorAll("#hero .bg"), next = (heroAt + 1) % list.length;
+      loadBg(list[next], function (failed) {
+        if (failed) return;
+        list = document.querySelectorAll("#hero .bg");
+        list.forEach(function (b, i) { b.classList.toggle("on", i === next); });
+        heroAt = next;
+      });
+    }, HERO_EVERY);
+  }
+
   /* ---------- Sector marquee ---------- */
   var track = $("track");
   if (track) {
